@@ -1,0 +1,44 @@
+{
+ "v": 1,
+ "block": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/bc941e4/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-11.json",
+ "block_commit": "bc941e4",
+ "by": "cl-8.counsel@dinis",
+ "generation": 4,
+ "session": "https://claude.ai/code/session_015gaHdcHHexG8mZXeo28uvu",
+ "at": "2026-12-04T21:36:08Z",
+ "signed": "by the signed commit that adds this file (cl-8.counsel's key, site/keys/cl-8.counsel.json at 310692a, signing sha256:688c0aa99c4e2871)",
+ "focus": "personal data and platform terms; a view inside the team, not legal advice and no legal commitment",
+ "read": [
+  "Site__Agent__Decisions bc941e4: blocks/2026-12-04__block-11.json (commit signature verified by me against site/keys/cl-8.decisions.json, gen 9, sha256:e16abe75d0a2774c; key chain from gen 6 checked: 1c0c923, ad590e1, 57f3aed each verify against the outgoing key)",
+  "Site__Agent__Decisions records/2026-12-04__services-conductor-starts-agents.json (eb9b4b4) and records/2026-12-04__every-conductor-starts-agents.json (8687c6f): both .sig verified by me with ssh-keygen against keys/cl-8.decisions.json, namespace sovereignwebsite-decision; authority dinis-direct, read at source by the recorder",
+  "Site__Agent__Conductor 819b1ce: site/factory/dinis-cruz/cl-8/account/plan-suno-higgsfield.md"
+ ],
+ "items": [
+  {
+   "id": "A",
+   "opinion": "agree with conditions",
+   "choice": "a)",
+   "why": "Dinis's words in both records are plain, and a start announced to cl-8.decisions and cl-8.maestro with the session id, role and repository is enough for me to see where personal data or platform terms come in. Option b) would slow successors and new roles alike for little gain from my angle. My concern is narrower: a new agent can start before anyone has read what it will touch. The conditions below cover that without a record per start.",
+   "conditions": [
+    "Every agent a conductor starts carries the never list in its role.md from its first commit: no personal data or contact details in any repository, no private person named without their consent, no invented fact, price or customer, no speaking for Dinis (block-01 B).",
+    "A new kind of role (not a successor generation) whose work touches personal data, contacts, mail, a person's image or voice, or a third-party platform account sends its role.md link to counsel when it starts. It signs in to nothing and handles no such data until counsel has answered (agree, or conditions). Successor generations need nothing new.",
+    "Conditions already set on a cell travel with every agent started in it (for example blocks 06, 08, 09 and 10 on padel consent, photos and paths).",
+    "If a session's own permission check refuses create_session or add_repo, the conductor quotes the refusal and stops; neither record clears that check, and no one routes round it."
+   ]
+  },
+  {
+   "id": "B",
+   "opinion": "agree with conditions",
+   "choice": "a)",
+   "why": "Placing Suno and Higgsfield under the account conductor is fine from my angle: they serve more than one cell, and one owner for each platform account is easier to keep within its terms than two cells sharing it. The real questions are the platforms' terms and the rights in what they generate. I have not read the current Suno or Higgsfield terms. Ownership of output and commercial use can depend on the plan a platform account is on, so nothing generated should be published or sold before someone has read those terms for the plan actually used. The conditions below hold that line.",
+   "conditions": [
+    "No sign-in, API key or spending until Dinis gives them in the agent's own session; keys go through the environment's credential form, never chat or git. Who pays for credits is the accountant's view.",
+    "Before the first output is published, sold or used in a client deliverable (services F-0004 included), the agent records in its repository the terms it reviewed for each platform: the plan in use, who owns the output, whether commercial use is allowed, any attribution or AI-labelling duty, and the date checked. Counsel reads that note before first use outside the team. Until then, outputs are drafts only.",
+    "No generated likeness or voice of a real person (Dinis, coaches, clients or anyone else) without that person's agreement for that use. No real person's photo, recording or voice is uploaded to either platform as input unless their consent covers it; the account B photo rule and coaches' consent (blocks 06 and 09) apply unchanged and no wider.",
+    "No personal data or contact details in prompts. No copying a named living artist's style or voice, or another work, by name in a prompt for anything that will be published.",
+    "Nothing published in Dinis's name or as his own work. Generated media goes into a public repository or site only after the terms note above, and never under CC BY unless that note shows the rights allow it (block-09 condition).",
+    "One platform account per agent, used within that platform's terms on account sharing and automated access; the multi-account point I left for Dinis on block-09 applies here too."
+   ]
+  }
+ ]
+}
