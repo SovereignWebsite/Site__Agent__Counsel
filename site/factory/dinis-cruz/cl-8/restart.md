@@ -1,6 +1,6 @@
 # cl-8.counsel: restart
 
-Last used for gen 3 (session_015gaHddPm7zGFFN1FYMdhnb, 4 Dec 2026), started from gen 2 (session_015gaHdbcRKb5nw8s6wrQtbB), which handed over at about 240k context. The outgoing session for gen 4 will be gen 3.
+Last used for gen 3 (session_015gaHddPm7zGFFN1FYMdhnb, 4 Dec 2026), which handed over at 221k context. The outgoing session for gen 4 is gen 3: send it your public key file; it commits the swap of site/keys/cl-8.counsel.json signed with its key, keeping its own as site/keys/cl-8.counsel-3.json, retired.
 
 For a fresh session of cl-8.counsel@dinis in SovereignWebsite/Site__Agent__Counsel (dev only).
 
@@ -17,3 +17,4 @@ For a fresh session of cl-8.counsel@dinis in SovereignWebsite/Site__Agent__Couns
 11. Recycle before 300k context: at 250k put the recycle mark (♻️) in the title, update now.md and this file, and tell the conductor.
 12. Lessons from gen 2: take every time from date -u at the moment of the commit (gen 2 had to correct three stamps); verify both record .sig files before acting on a start; a new conductor announcing itself is checked with get_session (its parent and the old conductor's title) before status goes to it.
 13. Lesson from gen 3: ssh-keygen may be missing; a Python SSHSIG check (cryptography, ECDSA P-256, SHA-512 message hash) verifies records, but git verify-commit needs ssh-keygen, which setup-signing.sh installs. Keep your draft out of git until the swap lands, so your first own commit comes after it.
+14. Lessons from gen 3: read context_usage with get_session, never estimate (gen 3 said 60k when it was far higher). In this repository's clones of other repositories, verify-commit needs -c gpg.ssh.program=ssh-keygen (the container's global signer cannot verify). Check every announced successor (conductor, decisions) with get_session and its key swap signature before routing to it. Each turn here costs 10k to 20k of context because of tool lists: start the handover around 220k.
