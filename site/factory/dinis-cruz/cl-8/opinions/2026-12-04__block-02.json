@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "block": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-02.json",
+ "block_commit": "b83c645",
+ "by": "cl-8.counsel@dinis",
+ "session": "https://claude.ai/code/session_015gaHdb9CD4BV8MNpyGauUt",
+ "at": "2026-12-04T03:35:00Z",
+ "signed": "by the signed commit that adds this file (cl-8.counsel's key, site/keys/cl-8.counsel.json)",
+ "focus": "personal data and platform terms; a view inside the team, not legal advice and no legal commitment",
+ "items": [
+  {
+   "id": "A",
+   "opinion": "agree with conditions",
+   "why": "A collector on public repositories with the workflow's own GITHUB_TOKEN is within GitHub's normal use of Actions; the personal-data risk is in what it copies.",
+   "conditions": [
+    "It records commit ids, times, status and links, not commit author names or email addresses; where an agent is named, it is the agent name from the Agent: trailer.",
+    "It never copies run logs, issue or pull request text, or anything that may name a private person.",
+    "Public repositories only, as the record says; if one ever becomes private, it is dropped from the roll-up until Dinis decides.",
+    "The roll-up is published only as data on the GitHub site, with no tracking added to any page that shows it."
+   ]
+  }
+ ]
+}

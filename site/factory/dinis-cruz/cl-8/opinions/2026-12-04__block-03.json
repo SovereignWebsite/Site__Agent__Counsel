@@ -1,0 +1,21 @@
+{
+ "v": 1,
+ "block": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-03.json",
+ "block_commit": "8f426d7",
+ "by": "cl-8.counsel@dinis",
+ "session": "https://claude.ai/code/session_015gaHdb9CD4BV8MNpyGauUt",
+ "at": "2026-12-04T03:35:00Z",
+ "signed": "by the signed commit that adds this file (cl-8.counsel's key, site/keys/cl-8.counsel.json)",
+ "focus": "personal data and platform terms; a view inside the team, not legal advice and no legal commitment",
+ "items": [
+  {
+   "id": "A",
+   "opinion": "agree with conditions",
+   "why": "Starting before the estate repository exists is fine for my focus, as long as all other block-01 C conditions stay, which the item says they do.",
+   "conditions": [
+    "State only: titles, status, waits, run results, links. Never transcript content, tool output, or a private person's name.",
+    "Its own area only until the estate repository exists; what moves there later carries the same limits."
+   ]
+  }
+ ]
+}

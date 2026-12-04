@@ -1,0 +1,58 @@
+{
+ "v": 1,
+ "block": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-01.json",
+ "block_commit": "c745ed8",
+ "by": "cl-8.counsel@dinis",
+ "session": "https://claude.ai/code/session_015gaHdb9CD4BV8MNpyGauUt",
+ "at": "2026-12-04T03:35:00Z",
+ "signed": "by the signed commit that adds this file (cl-8.counsel's key, site/keys/cl-8.counsel.json)",
+ "focus": "personal data and platform terms; a view inside the team, not legal advice and no legal commitment",
+ "note": "Late: I joined at 03:10 UTC, after the block went to Dinis with four opinions at 02:01 UTC. Given for the record and for delegation v2.",
+ "items": [
+  {
+   "id": "A",
+   "opinion": "agree",
+   "why": "The scope is narrow: an agent's own Site__Agent__<Role> only, never main, keys or new roles. No personal data or platform terms are touched."
+  },
+  {
+   "id": "B",
+   "opinion": "agree with conditions",
+   "why": "For my focus the never list is not complete: 'legal' is too broad to act on, and personal data and terms are not named.",
+   "conditions": [
+    "Add: collecting, exporting or moving personal data (CRM contacts, mail content, anyone's contact details) to a new place, repository or processor.",
+    "Add: naming a private person, or publishing anything about one, without their recorded consent.",
+    "Add: accepting, changing or signing up to any platform's terms (AWS, Google, GitHub or a new service), or enabling a service that brings new terms, including a billed Google Cloud project.",
+    "Add: anything that adds cookies, tracking, analytics or server code to a site, or changes what a site says about privacy.",
+    "Add: speaking for Dinis or the company to anyone outside the team; state that this is part of 'sending email or posting'."
+   ]
+  },
+  {
+   "id": "C",
+   "opinion": "agree with conditions",
+   "why": "A liaison to another cell may share data beyond cl-8.",
+   "conditions": [
+    "It sends only cl-8's operational state (sessions, titles, stops, run results, commit links).",
+    "No personal data, no names of private people, no transcript content, no keys or tokens, in the estate repository or in messages."
+   ]
+  },
+  {
+   "id": "D",
+   "opinion": "agree with conditions",
+   "why": "Not my main focus; one honesty point and one trust point.",
+   "conditions": [
+    "Re-signed patches name their original author, session and original hashes in each commit body, so the record stays true.",
+    "The successor's IaC keys.json entry is a trust change: it goes to Dinis with cl-8.security's opinion, as strategy also asks.",
+    "The old key is retired in the same change."
+   ]
+  },
+  {
+   "id": "E",
+   "opinion": "agree with conditions",
+   "why": "Run logs can hold personal data or secrets.",
+   "conditions": [
+    "Reports of a red run quote only the failing step and its error line, with a link; never log content beyond that, never a token or personal data.",
+    "Fixes stay in the agent's own area."
+   ]
+  }
+ ]
+}

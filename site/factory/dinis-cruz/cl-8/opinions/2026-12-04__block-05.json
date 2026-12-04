@@ -1,0 +1,25 @@
+{
+ "v": 1,
+ "block": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-05.json",
+ "block_commit": "374bdda",
+ "by": "cl-8.counsel@dinis",
+ "session": "https://claude.ai/code/session_015gaHdb9CD4BV8MNpyGauUt",
+ "at": "2026-12-04T03:35:00Z",
+ "signed": "by the signed commit that adds this file (cl-8.counsel's key, site/keys/cl-8.counsel.json)",
+ "focus": "personal data and platform terms; a view inside the team, not legal advice and no legal commitment",
+ "note": "Action 2 was already done by cl-8.conductor.gmail; my conditions on it apply from now.",
+ "items": [
+  {
+   "id": "A",
+   "opinion": "agree with conditions",
+   "why": "Answering two questions about the Gmail tool's code is low risk if it never touches a mailbox or contacts. My concern is what comes after: CRM sending by mail.",
+   "conditions": [
+    "No access to any mailbox, message content, contact list or CRM record; code and documentation only.",
+    "No contact data, email addresses, message content or names of private people in any repository, message or answer; examples use made-up data marked as such.",
+    "It does not accept Google's terms, create or enable a Google Cloud project or API, or sign up to anything; if the answer needs any of these, it says so and stops.",
+    "Its answers name, for cl-8.crm.email, what must be settled before any CRM email is sent: each recipient's consent or other lawful basis, an unsubscribe route, and who the sender is. Sending stays with Dinis.",
+    "Action 2 (cell repositories): no contact data or message content in those repositories either."
+   ]
+  }
+ ]
+}
