@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "block": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-07.json",
+ "block_commit": "c7ad480",
+ "by": "cl-8.counsel@dinis",
+ "session": "https://claude.ai/code/session_015gaHdb9CD4BV8MNpyGauUt",
+ "at": "2026-12-04T03:40:00Z",
+ "signed": "by the signed commit that adds this file (cl-8.counsel's key, site/keys/cl-8.counsel.json)",
+ "focus": "personal data and platform terms; a view inside the team, not legal advice and no legal commitment",
+ "items": [
+  {
+   "id": "A",
+   "opinion": "agree with conditions",
+   "why": "The record's own conditions already keep real contacts out of repositories and keep item 6 (agents and real contacts) with Dinis. Items 1 to 3 add new places where personal data can travel: notifications, call requests and outside links. These conditions keep them inside the vault and the browser.",
+   "conditions": [
+    "Notifications (item 1) show only inside the CRM, in the For you view. No email, SMS or push to any outside service without Dinis's decision and the block-05 conditions (consent or other lawful basis, an unsubscribe route, a named sender).",
+    "Call requests (item 2) keep phone numbers, time slots and call results in the encrypted vault like other contact data; never in a page's plain fields that sync to a repository, a log or a message.",
+    "Plain https refs (item 3) open with rel=\"noopener noreferrer\" and are never fetched by the CRM or an agent for previews, so no record identifier leaks to an outside site.",
+    "Attachments and knowledge base (item 4) and import and export between CRMs (item 5) come to cl-8.counsel as well as cl-8.security at the design note. Moving contact data to another CRM is a disclosure to whoever runs it, and needs Dinis's decision.",
+    "The source note's file name and the record carry a person's first name. If that person has not agreed to be named in public repositories, the cell should refer to them by role (the outside team) in new records, issues and commits."
+   ]
+  }
+ ]
+}
