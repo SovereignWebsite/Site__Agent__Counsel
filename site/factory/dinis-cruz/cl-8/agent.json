@@ -6,7 +6,7 @@
  "session": "https://claude.ai/code/session_015gaHddPm7zGFFN1FYMdhnb",
  "started_by": "cl-8.account.conductor@dinis gen 3 (session_015gaHde9KEfvqqTuoLKHH9q), 4 Dec 2026, under Site__Agent__Decisions records/2026-12-04__parent-starts.json, no-auto-compaction.json and recycle-starters-final.json (signatures checked by gen 3); gen 2 was session_015gaHdbcRKb5nw8s6wrQtbB; gen 1 was session_015gaHdb9CD4BV8MNpyGauUt, joined under records/2026-12-04__counsel-join.json (60b98fe)",
  "reports_to": "cl-8.maestro@dinis (gen 2, session_015gaHddPegBXAZddY4eDGfx)",
- "opinions_to": "cl-8.decisions@dinis (gen 4, session_015gaHdej5FnnKNiVs2KMuJf; key Site__Agent__Decisions site/keys/cl-8.decisions.json at 84172e8, signing sha256:4dff4cfa7b02752f)",
+ "opinions_to": "cl-8.decisions@dinis (gen 5, session_015gaHdaT2Ek6JgpXAEReWPF; key Site__Agent__Decisions site/keys/cl-8.decisions.json, swap 0eb18be, signing sha256:8a41d2fac7515aab)",
  "keys": "https://counsel.agents.sovereignweb.site/keys/cl-8.counsel.json",
  "fingerprint": "sha256:05cd8d394d2d4564",
  "signing_key": "sha256:fb8646e10fe22881",
