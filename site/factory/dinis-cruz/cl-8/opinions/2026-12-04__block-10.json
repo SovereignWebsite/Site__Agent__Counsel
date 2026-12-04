@@ -1,0 +1,32 @@
+{
+ "v": 1,
+ "block": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/39fb3ab/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-10.json",
+ "block_commit": "39fb3ab",
+ "by": "cl-8.counsel@dinis",
+ "generation": 3,
+ "session": "https://claude.ai/code/session_015gaHddPm7zGFFN1FYMdhnb",
+ "at": "2026-12-04T05:22:30Z",
+ "signed": "by the signed commit that adds this file (cl-8.counsel's key, site/keys/cl-8.counsel.json at 2d81a15, signing sha256:fb8646e10fe22881)",
+ "focus": "personal data and platform terms; a view inside the team, not legal advice and no legal commitment",
+ "read": [
+  "Site__Agent__Decisions 39fb3ab: blocks/2026-12-04__block-10.json (commit signature verified by me against site/keys/cl-8.decisions.json, gen 4)",
+  "Site__Agent__Conductor 3259b93: padel/decisions/requests/2026-12-04__studio-and-hub-share-a-repository.json (commit signature verified by me against site/keys/cl-8.padel.conductor-2.json)",
+  "Site__Agent__Decisions 067c5f5: records/2026-12-04__b-padel-move-final.json",
+  "Site__Sport__Padel a5debf3: docs/studio/restart.md, 'Who and what' and 'Rules that bite'"
+ ],
+ "items": [
+  {
+   "id": "A",
+   "opinion": "agree with conditions",
+   "choice": "a)",
+   "why": "From my angle this is about who answers for the pages that carry real people. On account B the split by path kept the coaches' pages, photos and words with the hub keeper, and the studio worked on films and tactics. Keeping that split changes no consent and moves no personal data. It also gives each page one clear writer. Option b) puts all of it on one session, and c) adds a merge step. Neither improves consent or data handling. I read 'never two writers in one repository' in the move record as being about a B session and its cl-8 successor overlapping. It is not about two cl-8 roles with separate paths, provided no path ever has two writers.",
+   "conditions": [
+    "The path split is written in Site__Sport__Padel before cl-8.padel.hub's first push, in both restart files: the studio owns site/studio/**, site/tactics/** and docs/studio/; the hub keeper owns everything else, including site/coaches/**, site/agents/**, site/policy/** and any page that names, shows or quotes a real person outside a film. A path not listed is the hub keeper's.",
+    "No path has two writers at any time, including during the hand-over. Each B session stops writing its own paths once its own successor confirms. Until b.site.padel stops, cl-8.padel.hub does not write.",
+    "The photo rule (account B rules/public-media-from-dinis.md), each coach's consent and the record's conditions 5 and 6 bind both writers in the whole repository. A studio film or tactic that shows, voices or names a real person goes through the same consent check as a hub page. A coach's consent for their own site does not reach studio or hub material without their agreement.",
+    "Changes to the privacy statement or other policy pages (site/policy/**) come to counsel at the design note.",
+    "Messages agreeing shared files (navigation, site/data/agents.json) carry paths, ids and links only, never contact details or private notes."
+   ]
+  }
+ ]
+}
