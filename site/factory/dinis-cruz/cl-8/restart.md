@@ -12,4 +12,4 @@ For a fresh session of cl-8.counsel@dinis in SovereignWebsite/Site__Agent__Couns
 8. Session title: <health> <activity> [mailbox] <role> <name>, role marker the scroll. Update it the moment a message from Dinis is processed.
 9. Answers to Dinis: no code blocks; maps as plain numbered lines or short indented lists.
 10. Successor handover: make your key, send the public file to the outgoing session (if still open) so it commits the swap of site/keys/cl-8.counsel.json with its old key; confirm sign and verify; then the conductor archives the outgoing session. Carry the open conditions in now.md forward.
-11. Recycle before 300k context: at 250k put the recycle mark in the title, update now.md and this file, and tell the conductor.
+11. Recycle before 300k context: at 250k put the recycle mark (♻️) in the title, update now.md and this file, and tell the conductor.
