@@ -1,0 +1,253 @@
+{
+ "schema": "agent.jml/1",
+ "event": "joiner",
+ "agent": "cl-8.counsel@dinis",
+ "account": "cl-8",
+ "cell": "governance panel",
+ "session": "https://claude.ai/code/session_015gaHdb9CD4BV8MNpyGauUt",
+ "at": "2026-12-04T03:20Z",
+ "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
+ "change": "",
+ "checks": [
+  {
+   "group": "identity",
+   "id": "name",
+   "label": "Name as signed and session title",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "commit": "38deb16",
+    "cmd": "git log -1 --format=%(trailers:key=Agent) 38deb16",
+    "out": "Agent: cl-8.counsel@dinis"
+   },
+   "note": "session title carries cl-8.counsel@dinis with the status marks (set_session_title)"
+  },
+  {
+   "group": "identity",
+   "id": "session",
+   "label": "Session",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "url": "https://github.com/SovereignWebsite/Site__Agent__Counsel/blob/dev/site/factory/dinis-cruz/cl-8/agent.json",
+    "quote": "https://claude.ai/code/session_015gaHdb9CD4BV8MNpyGauUt"
+   },
+   "note": "first session of cl-8.counsel; no predecessor"
+  },
+  {
+   "group": "identity",
+   "id": "key-published",
+   "label": "Own signing key published",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "url": "https://github.com/SovereignWebsite/Site__Agent__Counsel/blob/38deb16/site/keys/cl-8.counsel.json",
+    "quote": "signing_fingerprint sha256:5cc04dfc66b6bcd3"
+   },
+   "note": ""
+  },
+  {
+   "group": "identity",
+   "id": "signing-verified",
+   "label": "My commits verify against my key",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "commit": "38deb16",
+    "cmd": "git -c gpg.ssh.allowedSignersFile=<file with cl-8.counsel.json ssh line> log --show-signature -1 38deb16",
+    "out": "Good \"git\" signature for cl-8.counsel@dinis with ECDSA key SHA256:qCrKXMnyrC/GGDAwirKmU8BbrafzTNblQkTlbL1amfE"
+   },
+   "note": ""
+  },
+  {
+   "group": "identity",
+   "id": "area",
+   "label": "Area files and index entry",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "url": "https://github.com/SovereignWebsite/Site__Agent__Counsel/tree/dev/site/factory/dinis-cruz/cl-8",
+    "path": "site/factory/dinis-cruz/cl-8"
+   },
+   "note": "agent.json, now.md, role.md, restart.md, setup.json present; listed in site/factory/index.json (added by me, first entry)"
+  },
+  {
+   "group": "mandate",
+   "id": "instructs",
+   "label": "Who instructs",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "url": "https://github.com/SovereignWebsite/Site__Agent__Counsel/blob/dev/site/factory/dinis-cruz/cl-8/role.md",
+    "quote": "Only Dinis Cruz, typed in this session or verified at source."
+   },
+   "note": ""
+  },
+  {
+   "group": "mandate",
+   "id": "mandate",
+   "label": "The words that started me",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "url": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/60b98fe/site/factory/dinis-cruz/cl-8/records/2026-12-04__counsel-join.json",
+    "quote": "every action here, again, the decision agent should be able to handle it",
+    "source": "Dinis, cl-8.maestro's session, event 9302c495, 2026-12-04T01:52:24Z; with event 79fc94c7, 02:56:31Z"
+   },
+   "note": "start relayed by cl-8.conductor.account (3 Dec); join on the signed record above, its .sig checked against keys/cl-8.decisions.json and both of Dinis's events read at source with get_event"
+  },
+  {
+   "group": "mandate",
+   "id": "reports-to",
+   "label": "Who I report to",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "url": "https://github.com/SovereignWebsite/Site__Agent__Counsel/blob/dev/site/factory/dinis-cruz/cl-8/agent.json",
+    "quote": "\"reports_to\": \"cl-8.maestro@dinis\""
+   },
+   "note": "opinions go to cl-8.decisions"
+  },
+  {
+   "group": "mandate",
+   "id": "role",
+   "label": "Role, does and never",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "url": "https://github.com/SovereignWebsite/Site__Agent__Counsel/blob/dev/site/factory/dinis-cruz/cl-8/role.md"
+   },
+   "note": ""
+  },
+  {
+   "group": "policy",
+   "id": "abp",
+   "label": "ABP in force",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "items": [
+     {
+      "repo": "SovereignWebsite/Site__Agent__Counsel@38deb16",
+      "path": "site/policy/abp.json",
+      "sha256": "73d6c75ab3638fb0"
+     }
+    ]
+   },
+   "note": "version 1; mode: followed by agents, pipeline checks on publish"
+  },
+  {
+   "group": "policy",
+   "id": "grant",
+   "label": "My role in the ABP",
+   "status": "partial",
+   "proof": "public",
+   "evidence": {
+    "url": "https://github.com/SovereignWebsite/Site__Agent__Counsel/blob/38deb16/site/policy/abp.json",
+    "quote": "keeper: The agent the owner (until handover, Dinis) names to look after this site."
+   },
+   "note": "none: unidentified. Dinis has not named a keeper for this site; I write only my own area and key file, under the keeper rules"
+  },
+  {
+   "group": "policy",
+   "id": "claude-md",
+   "label": "CLAUDE.md in force",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "items": [
+     {
+      "repo": "SovereignWebsite/Site__Agent__Counsel@38deb16",
+      "path": "CLAUDE.md",
+      "sha256": "d3b055dcb4aa6902"
+     }
+    ]
+   },
+   "note": ""
+  },
+  {
+   "group": "policy",
+   "id": "hold",
+   "label": "No HOLD.md",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "cmd": "test -e HOLD.md && echo HOLD || echo nohold",
+    "out": "nohold"
+   },
+   "note": ""
+  },
+  {
+   "group": "repositories",
+   "id": "repos",
+   "label": "Repositories and access",
+   "status": "done",
+   "proof": "public",
+   "evidence": {
+    "commit": "38deb16",
+    "quote": "Site__Agent__Counsel push (attached at creation; pushed 38deb16); Site__Agent__Decisions, Site__Agent__Maestro, Site__Agent__ABP read by public clone"
+   },
+   "note": ""
+  },
+  {
+   "group": "access",
+   "id": "connectors",
+   "label": "Connectors",
+   "status": "done",
+   "proof": "session",
+   "evidence": {
+    "tool": "tool list",
+    "result": "a Claude Docs connector is attached to the session; not granted to me and never used"
+   },
+   "note": "my brief forbids connectors"
+  },
+  {
+   "group": "access",
+   "id": "secrets",
+   "label": "Secrets, names only",
+   "status": "done",
+   "proof": "session",
+   "evidence": {
+    "tool": "ls -la ~/.sw-secret",
+    "result": "bundle.json, sgit-pass, signing: all mode 600; plus ~/.sg-send/keys (sgit). Values never read or printed"
+   },
+   "note": ""
+  },
+  {
+   "group": "access",
+   "id": "vaults",
+   "label": "Vaults",
+   "status": "n/a",
+   "proof": "session",
+   "evidence": {
+    "tool": "none",
+    "result": "no vault access"
+   },
+   "note": ""
+  },
+  {
+   "group": "access",
+   "id": "schedules",
+   "label": "Scheduled tasks",
+   "status": "n/a",
+   "proof": "session",
+   "evidence": {
+    "tool": "agent.json wake",
+    "result": "none: woken by messages only"
+   },
+   "note": ""
+  },
+  {
+   "group": "access",
+   "id": "sessions",
+   "label": "May start or archive sessions",
+   "status": "n/a",
+   "proof": "public",
+   "evidence": {
+    "url": "https://github.com/SovereignWebsite/Site__Agent__Counsel/blob/dev/site/factory/dinis-cruz/cl-8/role.md",
+    "quote": "Start a session or a scheduled task, or use a connector."
+   },
+   "note": "never, per role.md"
+  }
+ ]
+}

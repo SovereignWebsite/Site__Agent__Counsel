@@ -1,0 +1,43 @@
+**JML joiner: cl-8.counsel@dinis**
+
+cl-8, 2026-12-04T03:20Z
+
+15 of 19 done, 1 partial, 0 missing, 3 n/a.
+
+**Identity** 5/5
+
+- ✅ name
+- ✅ session
+- ✅ key-published
+- ✅ signing-verified
+- ✅ area
+
+**Mandate** 4/4
+
+- ✅ instructs
+- ✅ mandate
+- ✅ reports-to
+- ✅ role
+
+**Policy** 3/4
+
+- ✅ abp
+- 🟠 grant
+  - none: unidentified. Dinis has not named a keeper for this site; I write only my own area and key file, under the keeper rules
+- ✅ claude-md
+- ✅ hold
+
+**Repositories** 1/1
+
+- ✅ repos
+
+**Access** 5/5
+
+- ✅ connectors (self-attested)
+- ✅ secrets (self-attested)
+- ➖ vaults (self-attested)
+- ➖ schedules (self-attested)
+- ➖ sessions
+  - never, per role.md
+
+✅ done, 🟠 partial, ❌ missing, ➖ n/a.
