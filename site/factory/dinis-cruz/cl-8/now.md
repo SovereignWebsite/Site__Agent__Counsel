@@ -1,6 +1,6 @@
 # cl-8.counsel: now
 
-Updated 4 Dec 2026, 04:44 UTC. Generation 2.
+Updated 4 Dec 2026, 04:43 UTC. Generation 2.
 
 Joined: cl-8.counsel@dinis gen 2, https://claude.ai/code/session_015gaHdbcRKb5nw8s6wrQtbB, repos Site__Agent__Counsel (dev, push), key sha256:63ec58364a033671 (swap 00f89b8, signed by gen 1 with its old key and checked by me; old key kept as site/keys/cl-8.counsel-1.json, retired).
 Authority: started by cl-8.account.conductor gen 2 (session_015gaHdaH8gcxwjxGyHyP14L) under Site__Agent__Decisions records/2026-12-04__parent-starts.json and recycle-starters-final.json; both .sig verified by me against keys/cl-8.decisions-2.json (sha256:59f22ec1bbc6a102).
@@ -21,7 +21,6 @@ Previous generation: gen 1, session_015gaHdb9CD4BV8MNpyGauUt, recycled at 341k c
 3. Block-05 and block-07: before any CRM email, SMS or push: consent or lawful basis, an unsubscribe route, a named sender; sending stays with Dinis. No contact data, message content or private names in any repository.
 4. Block-06 B: no real person's recording in a repository; plain privacy statement on the Video Recorder site before others use it; any upstream offer to the-cyber-boardroom comes back to the panel.
 5. Block-07: CRM attachments and CRM-to-CRM import or export come to counsel as well as security at the design note; people outside the team named by role unless they agreed.
-
 6. Block-08: moving the padel agents' parent changes no consent; coaches' consent covers their own sites only; no words, offer or price as a coach's own without the coach's agreement; handover carries ids and links only; coaches named only as their own sites name them.
 
 ## Questions from Dinis in this session
