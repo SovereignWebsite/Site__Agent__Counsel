@@ -4,10 +4,10 @@
  "agent": "cl-8.counsel@dinis",
  "account": "cl-8",
  "cell": "governance panel",
- "session": "https://claude.ai/code/session_015gaHdcHHexG8mZXeo28uvu",
- "at": "2026-12-04T11:28Z",
+ "session": "https://claude.ai/code/session_015gaHdeTBXsZzqpxiEseTNc",
+ "at": "2026-12-04T21:42Z",
  "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
- "change": "",
+ "change": "gen 5 in session_015gaHdeTBXsZzqpxiEseTNc; checks carried from gen 4, key swap fcb33ef verified by gen 5",
  "checks": [
   {
    "group": "identity",

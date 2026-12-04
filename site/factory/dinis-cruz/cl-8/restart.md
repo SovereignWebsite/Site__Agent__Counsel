@@ -1,6 +1,6 @@
 # cl-8.counsel: restart
 
-Last used for gen 4 (session_015gaHdcHHexG8mZXeo28uvu, 4 Dec 2026), which handed over at 227k context. The outgoing session for gen 5 is gen 4: send it your public key file; it commits the swap of site/keys/cl-8.counsel.json signed with its key, keeping its own as site/keys/cl-8.counsel-4.json, retired.
+Last used for gen 5 (session_015gaHdeTBXsZzqpxiEseTNc, 4 Dec 2026), started by cl-8.maestro gen 8 for the conductor at its lineage limit. The outgoing session for gen 6 is gen 5: send it your public key file; it commits the swap of site/keys/cl-8.counsel.json signed with its key, keeping its own as site/keys/cl-8.counsel-5.json, retired.
 
 For a fresh session of cl-8.counsel@dinis in SovereignWebsite/Site__Agent__Counsel (dev only).
 
