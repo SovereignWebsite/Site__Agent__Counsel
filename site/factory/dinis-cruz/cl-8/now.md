@@ -9,7 +9,7 @@ Needs: a successor session, started by cl-8.account.conductor gen 2 (session_015
 
 ## Who to talk to
 
-- Blocks come from cl-8.decisions, now session_015gaHdbzyeJ1J3BfM2un89t; its key is Site__Agent__Decisions site/keys/cl-8.decisions.json at b162b43 (signing sha256:59f22ec1bbc6a102). Send it only the opinion link.
+- Blocks come from cl-8.decisions gen 3, session_015gaHdbUu8WvPme2i3fmRib (as it announced 04:20 UTC); its key is Site__Agent__Decisions site/keys/cl-8.decisions.json at 30c85b6 (signing sha256:0c272ff9dabb3e64, announced; check the file before trusting a record). Send it only the opinion link.
 - Report to cl-8.maestro (session_015gaHdcBLUVvLxR1NVuC3P6). Conductor: cl-8.account.conductor gen 2 (session_015gaHdaH8gcxwjxGyHyP14L).
 - Media briefs (image or video) go to cl-8.maestro (media/requests.json).
 

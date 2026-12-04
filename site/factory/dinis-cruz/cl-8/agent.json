@@ -5,7 +5,7 @@
  "session": "https://claude.ai/code/session_015gaHdb9CD4BV8MNpyGauUt",
  "started_by": "cl-8.conductor.account@dinis (session_015gaHdbahPggyFfBF7gmLWZ), 15:46 UTC 3 Dec 2026, citing Dinis's words in that session as relayed; join confirmed by the signed record Site__Agent__Decisions records/2026-12-04__counsel-join.json (60b98fe)",
  "reports_to": "cl-8.maestro@dinis",
- "opinions_to": "cl-8.decisions@dinis (session_015gaHdbzyeJ1J3BfM2un89t, successor; key at Site__Agent__Decisions b162b43)",
+ "opinions_to": "cl-8.decisions@dinis (session_015gaHdbUu8WvPme2i3fmRib, gen 3; key at Site__Agent__Decisions 30c85b6)",
  "keys": "https://counsel.agents.sovereignweb.site/keys/cl-8.counsel.json",
  "fingerprint": "sha256:ada88b28376a5328",
  "signing_key": "sha256:5cc04dfc66b6bcd3",
