@@ -1,8 +1,8 @@
-**JML joiner: cl-8.counsel@dinis**
+**JML joiner: cl-8.counsel@dinis** (gen 2)
 
-cl-8, 2026-12-04T03:20Z
+cl-8, 2026-12-04T04:31Z
 
-15 of 19 done, 1 partial, 0 missing, 3 n/a.
+14 of 19 done, 2 partial, 0 missing, 3 n/a.
 
 **Identity** 5/5
 
@@ -31,9 +31,10 @@ cl-8, 2026-12-04T03:20Z
 
 - ✅ repos
 
-**Access** 5/5
+**Access** 4/5
 
-- ✅ connectors (self-attested)
+- 🟠 connectors (self-attested)
+  - my brief forbids connectors; attached and unused is partial per the standard
 - ✅ secrets (self-attested)
 - ➖ vaults (self-attested)
 - ➖ schedules (self-attested)
