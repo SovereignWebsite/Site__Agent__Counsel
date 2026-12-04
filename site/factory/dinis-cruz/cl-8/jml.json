@@ -4,8 +4,8 @@
  "agent": "cl-8.counsel@dinis",
  "account": "cl-8",
  "cell": "governance panel",
- "session": "https://claude.ai/code/session_015gaHdbcRKb5nw8s6wrQtbB",
- "at": "2026-12-04T04:30Z",
+ "session": "https://claude.ai/code/session_015gaHddPm7zGFFN1FYMdhnb",
+ "at": "2026-12-04T05:21Z",
  "standard": "https://github.com/SovereignWebsite/Site__Agent__ABP/blob/dev/site/factory/dinis-cruz/account-d/jml/README.md",
  "change": "",
  "checks": [
@@ -16,11 +16,11 @@
    "status": "done",
    "proof": "public",
    "evidence": {
-    "commit": "5ea85d3",
-    "cmd": "git log -1 --format=%(trailers:key=Agent) 5ea85d3",
+    "commit": "HEAD (this joiner commit)",
+    "cmd": "git log -1 --format=%(trailers:key=Agent)",
     "out": "Agent: cl-8.counsel@dinis"
    },
-   "note": "session title \"🟣 ▶️ 📜 cl-8.counsel@dinis (gen 2)\" (get_session)"
+   "note": "session title \"🟣 ▶️ 📜 cl-8.counsel@dinis (gen 3)\" (get_session)"
   },
   {
    "group": "identity",
@@ -29,10 +29,10 @@
    "status": "done",
    "proof": "public",
    "evidence": {
-    "url": "https://github.com/SovereignWebsite/Site__Agent__Counsel/blob/5ea85d3/site/factory/dinis-cruz/cl-8/agent.json",
-    "quote": "https://claude.ai/code/session_015gaHdbcRKb5nw8s6wrQtbB"
+    "url": "https://github.com/SovereignWebsite/Site__Agent__Counsel/blob/dev/site/factory/dinis-cruz/cl-8/agent.json",
+    "quote": "https://claude.ai/code/session_015gaHddPm7zGFFN1FYMdhnb"
    },
-   "note": "gen 2; predecessor gen 1, session_015gaHdb9CD4BV8MNpyGauUt, recycled at 341k"
+   "note": "gen 3; predecessor gen 2, session_015gaHdbcRKb5nw8s6wrQtbB, handed over at about 240k"
   },
   {
    "group": "identity",
@@ -41,23 +41,23 @@
    "status": "done",
    "proof": "public",
    "evidence": {
-    "url": "https://github.com/SovereignWebsite/Site__Agent__Counsel/blob/00f89b8/site/keys/cl-8.counsel.json",
-    "quote": "signing_fingerprint sha256:63ec58364a033671"
+    "url": "https://github.com/SovereignWebsite/Site__Agent__Counsel/blob/2d81a15/site/keys/cl-8.counsel.json",
+    "quote": "signing_fingerprint sha256:fb8646e10fe22881"
    },
-   "note": "swap committed by gen 1 with its old key (00f89b8, verified); old key kept as site/keys/cl-8.counsel-1.json, status retired"
+   "note": "swap committed by gen 2 with its key (2d81a15, verified by me: Good signature, SHA256:1nfH2W...); gen 2's key kept as site/keys/cl-8.counsel-2.json, status retired"
   },
   {
    "group": "identity",
    "id": "signing-verified",
    "label": "My commits verify against my key",
-   "status": "done",
+   "status": "partial",
    "proof": "public",
    "evidence": {
-    "commit": "5ea85d3",
-    "cmd": "git -c gpg.ssh.allowedSignersFile=<file with cl-8.counsel.json ssh line at 00f89b8> verify-commit 5ea85d3",
-    "out": "Good \"git\" signature for cl-8.counsel@dinis with ECDSA key SHA256:1nfH2WaanYJ2PuRFvAZnEfeR42FvDNK0xj8T1Pslhss"
+    "commit": "HEAD (this joiner commit)",
+    "cmd": "git -c gpg.ssh.allowedSignersFile=<file with cl-8.counsel.json ssh line at 2d81a15> verify-commit HEAD",
+    "out": "checked after push; result in the next commit and in now.md"
    },
-   "note": ""
+   "note": "this commit is the first signed with the gen 3 key"
   },
   {
    "group": "identity",
@@ -66,7 +66,7 @@
    "status": "done",
    "proof": "public",
    "evidence": {
-    "url": "https://github.com/SovereignWebsite/Site__Agent__Counsel/tree/5ea85d3/site/factory/dinis-cruz/cl-8",
+    "url": "https://github.com/SovereignWebsite/Site__Agent__Counsel/tree/dev/site/factory/dinis-cruz/cl-8",
     "path": "site/factory/dinis-cruz/cl-8"
    },
    "note": "agent.json, now.md, role.md, restart.md, setup.json present; listed in site/factory/index.json"
@@ -90,11 +90,11 @@
    "status": "done",
    "proof": "public",
    "evidence": {
-    "url": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/cfe0553/site/factory/dinis-cruz/cl-8/records/2026-12-04__parent-starts.json",
+    "url": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/84172e8/site/factory/dinis-cruz/cl-8/records/2026-12-04__parent-starts.json",
     "quote": "But the conductor is the one that should start the agents, because again, as part of their conducting roles, right?",
     "source": "Dinis, cl-8.maestro's session, event 8b0e53c4, 2026-12-04T04:09:20Z, as recorded"
    },
-   "note": "started by cl-8.account.conductor gen 2 (session_015gaHdaH8gcxwjxGyHyP14L) as successor; record .sig verified by me against keys/cl-8.decisions-2.json; the role itself rests on records/2026-12-04__counsel-join.json (60b98fe), checked by gen 1"
+   "note": "started by cl-8.account.conductor gen 3 (session_015gaHde9KEfvqqTuoLKHH9q) as successor; .sig of parent-starts and recycle-starters-final verified by me against keys/cl-8.decisions-2.json, no-auto-compaction against keys/cl-8.decisions-1.json (Python SSHSIG check, namespace sovereignwebsite-decision); the role rests on records/2026-12-04__counsel-join.json (60b98fe), checked by gen 1"
   },
   {
    "group": "mandate",
@@ -103,10 +103,10 @@
    "status": "done",
    "proof": "public",
    "evidence": {
-    "url": "https://github.com/SovereignWebsite/Site__Agent__Counsel/blob/5ea85d3/site/factory/dinis-cruz/cl-8/agent.json",
+    "url": "https://github.com/SovereignWebsite/Site__Agent__Counsel/blob/dev/site/factory/dinis-cruz/cl-8/agent.json",
     "quote": "\"reports_to\": \"cl-8.maestro@dinis (gen 2, session_015gaHddPegBXAZddY4eDGfx)\""
    },
-   "note": "opinions go to cl-8.decisions gen 3"
+   "note": "opinions go to cl-8.decisions gen 4 (session_015gaHdej5FnnKNiVs2KMuJf)"
   },
   {
    "group": "mandate",
@@ -115,7 +115,7 @@
    "status": "done",
    "proof": "public",
    "evidence": {
-    "url": "https://github.com/SovereignWebsite/Site__Agent__Counsel/blob/5ea85d3/site/factory/dinis-cruz/cl-8/role.md"
+    "url": "https://github.com/SovereignWebsite/Site__Agent__Counsel/blob/dev/site/factory/dinis-cruz/cl-8/role.md"
    },
    "note": ""
   },
@@ -128,7 +128,7 @@
    "evidence": {
     "items": [
      {
-      "repo": "SovereignWebsite/Site__Agent__Counsel@5ea85d3",
+      "repo": "SovereignWebsite/Site__Agent__Counsel@2d81a15",
       "path": "site/policy/abp.json",
       "sha256": "73d6c75ab3638fb0"
      }
@@ -143,7 +143,7 @@
    "status": "partial",
    "proof": "public",
    "evidence": {
-    "url": "https://github.com/SovereignWebsite/Site__Agent__Counsel/blob/5ea85d3/site/policy/abp.json",
+    "url": "https://github.com/SovereignWebsite/Site__Agent__Counsel/blob/2d81a15/site/policy/abp.json",
     "quote": "keeper: The agent the owner (until handover, Dinis) names to look after this site."
    },
    "note": "none: unidentified. Dinis has not named a keeper for this site; I write only my own area and key file, under the keeper rules"
@@ -157,7 +157,7 @@
    "evidence": {
     "items": [
      {
-      "repo": "SovereignWebsite/Site__Agent__Counsel@5ea85d3",
+      "repo": "SovereignWebsite/Site__Agent__Counsel@2d81a15",
       "path": "CLAUDE.md",
       "sha256": "d3b055dcb4aa6902"
      }
@@ -184,8 +184,8 @@
    "status": "done",
    "proof": "public",
    "evidence": {
-    "commit": "5ea85d3",
-    "quote": "Site__Agent__Counsel push (session source; add_repo push says already attached; pushed 5ea85d3); Site__Agent__Decisions, Site__Agent__Maestro, Site__Agent__ABP read by public clone"
+    "commit": "2d81a15",
+    "quote": "Site__Agent__Counsel push (session source); Site__Agent__Decisions and Site__Agent__Maestro read by public clone (depth 1)"
    },
    "note": ""
   },
@@ -209,7 +209,7 @@
    "proof": "session",
    "evidence": {
     "tool": "ls -la ~/.sw-secret",
-    "result": "bundle.json, sgit-pass, signing: all mode 600; plus ~/.sg-send/keys (sgit). Values never read or printed"
+    "result": "bundle.json, sgit-pass, signing in ~/.sw-secret; plus ~/.sg-send/keys (sgit). Values never read or printed"
    },
    "note": ""
   },
@@ -249,5 +249,11 @@
    },
    "note": "never, per role.md"
   }
- ]
+ ],
+ "predecessor": {
+  "agent": "cl-8.counsel@dinis gen 2",
+  "session": "https://claude.ai/code/session_015gaHdbcRKb5nw8s6wrQtbB",
+  "handover": "827b721 (now.md, restart.md)",
+  "key_swap": "2d81a15, signed by gen 2 with its key, verified by gen 3"
+ }
 }

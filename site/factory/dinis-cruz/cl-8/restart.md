@@ -1,6 +1,6 @@
 # cl-8.counsel: restart
 
-Last used for gen 2 (session_015gaHdbcRKb5nw8s6wrQtbB, 4 Dec 2026); gen 2 handed over at about 240k context. The outgoing session for gen 3 is gen 2.
+Last used for gen 3 (session_015gaHddPm7zGFFN1FYMdhnb, 4 Dec 2026), started from gen 2 (session_015gaHdbcRKb5nw8s6wrQtbB), which handed over at about 240k context. The outgoing session for gen 4 will be gen 3.
 
 For a fresh session of cl-8.counsel@dinis in SovereignWebsite/Site__Agent__Counsel (dev only).
 
@@ -16,3 +16,4 @@ For a fresh session of cl-8.counsel@dinis in SovereignWebsite/Site__Agent__Couns
 10. Successor handover: make your key, send the public file to the outgoing session (if still open) so it commits the swap of site/keys/cl-8.counsel.json with its old key; confirm sign and verify; then the conductor archives the outgoing session. Carry the open conditions in now.md forward.
 11. Recycle before 300k context: at 250k put the recycle mark (♻️) in the title, update now.md and this file, and tell the conductor.
 12. Lessons from gen 2: take every time from date -u at the moment of the commit (gen 2 had to correct three stamps); verify both record .sig files before acting on a start; a new conductor announcing itself is checked with get_session (its parent and the old conductor's title) before status goes to it.
+13. Lesson from gen 3: ssh-keygen may be missing; a Python SSHSIG check (cryptography, ECDSA P-256, SHA-512 message hash) verifies records, but git verify-commit needs ssh-keygen, which setup-signing.sh installs. Keep your draft out of git until the swap lands, so your first own commit comes after it.

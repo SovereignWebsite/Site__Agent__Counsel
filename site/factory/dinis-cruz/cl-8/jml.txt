@@ -1,15 +1,16 @@
-**JML joiner: cl-8.counsel@dinis** (gen 2)
+**JML joiner: cl-8.counsel@dinis** (gen 3)
 
-cl-8, 2026-12-04T04:30Z
+cl-8, 2026-12-04T05:21Z; predecessor gen 2, session_015gaHdbcRKb5nw8s6wrQtbB
 
-14 of 19 done, 2 partial, 0 missing, 3 n/a.
+13 of 19 done, 3 partial, 0 missing, 3 n/a.
 
-**Identity** 5/5
+**Identity** 4/5
 
 - ✅ name
 - ✅ session
 - ✅ key-published
-- ✅ signing-verified
+- 🟠 signing-verified
+  - this commit is the first signed with the gen 3 key; checked after push
 - ✅ area
 
 **Mandate** 4/4
