@@ -2,15 +2,14 @@
 
 cl-8, 2026-12-04T05:21Z; predecessor gen 2, session_015gaHdbcRKb5nw8s6wrQtbB
 
-13 of 19 done, 3 partial, 0 missing, 3 n/a.
+14 of 19 done, 2 partial, 0 missing, 3 n/a.
 
-**Identity** 4/5
+**Identity** 5/5
 
 - ✅ name
 - ✅ session
 - ✅ key-published
-- 🟠 signing-verified
-  - this commit is the first signed with the gen 3 key; checked after push
+- ✅ signing-verified
 - ✅ area
 
 **Mandate** 4/4

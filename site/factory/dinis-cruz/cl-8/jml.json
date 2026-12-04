@@ -16,7 +16,7 @@
    "status": "done",
    "proof": "public",
    "evidence": {
-    "commit": "HEAD (this joiner commit)",
+    "commit": "6f0a34a",
     "cmd": "git log -1 --format=%(trailers:key=Agent)",
     "out": "Agent: cl-8.counsel@dinis"
    },
@@ -50,14 +50,14 @@
    "group": "identity",
    "id": "signing-verified",
    "label": "My commits verify against my key",
-   "status": "partial",
+   "status": "done",
    "proof": "public",
    "evidence": {
-    "commit": "HEAD (this joiner commit)",
-    "cmd": "git -c gpg.ssh.allowedSignersFile=<file with cl-8.counsel.json ssh line at 2d81a15> verify-commit HEAD",
-    "out": "checked after push; result in the next commit and in now.md"
+    "commit": "6f0a34a",
+    "cmd": "git -c gpg.ssh.allowedSignersFile=<file with cl-8.counsel.json ssh line at 2d81a15> verify-commit 6f0a34a",
+    "out": "Good \"git\" signature for cl-8.counsel@dinis with ECDSA key SHA256:Ei4nPALgwa7sG00reZISqCLR7cGQhF+160Z+FtYzv88"
    },
-   "note": "this commit is the first signed with the gen 3 key"
+   "note": "first commit signed with the gen 3 key"
   },
   {
    "group": "identity",
