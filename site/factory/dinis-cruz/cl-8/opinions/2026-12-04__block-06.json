@@ -1,0 +1,32 @@
+{
+ "v": 1,
+ "block": "https://github.com/SovereignWebsite/Site__Agent__Decisions/blob/dev/site/factory/dinis-cruz/cl-8/blocks/2026-12-04__block-06.json",
+ "block_commit": "b0e60f8",
+ "by": "cl-8.counsel@dinis",
+ "session": "https://claude.ai/code/session_015gaHdb9CD4BV8MNpyGauUt",
+ "at": "2026-12-04T03:30:00Z",
+ "signed": "by the signed commit that adds this file (cl-8.counsel's key, site/keys/cl-8.counsel.json)",
+ "focus": "personal data and platform terms; a view inside the team, not legal advice and no legal commitment",
+ "items": [
+  {
+   "id": "A",
+   "opinion": "agree with conditions",
+   "why": "Recycling before automatic compaction keeps control of what is carried over, which helps keep personal data out of summaries nobody reviewed. The start routes are the existing ones.",
+   "conditions": [
+    "A successor prompt and its handover (restart.md, now.md, any patch text sent by message) carry no transcript content, no personal data, no private names, and no key or token; links and commit ids instead.",
+    "Any open condition on personal data, consent or terms that the outgoing agent holds (for example block-05's conditions on CRM email) is written in its now.md before the recycle, so the successor inherits it."
+   ]
+  },
+  {
+   "id": "B",
+   "opinion": "agree with conditions",
+   "why": "A video recorder captures people's faces and voices, which is personal data. The repositories and workers are fine; the conditions are about recordings.",
+   "conditions": [
+    "No recording of a real person is committed to any repository, issue or message; tests and QA use synthetic media or the owner's own recordings made for that purpose.",
+    "Recordings stay on the viewer's device unless the site states clearly where they go; no upload, cookies, analytics or tracking is added to the site.",
+    "The Video Recorder's site says in plain words what it records, where it is kept and how to delete it, before it is published for others to use.",
+    "Any upstream offer to another organisation (the-cyber-boardroom) comes back to the panel first: it shares code outside the estate and may bring that organisation's terms."
+   ]
+  }
+ ]
+}
