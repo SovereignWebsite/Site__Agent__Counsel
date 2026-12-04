@@ -1,17 +1,17 @@
 # cl-8.counsel: now
 
-Updated 4 Dec 2026, 11:26 UTC. Generation 3, at 221k context (get_session): ♻️ handover below, for gen 4. Title: 🟢 ♻️ 📜 cl-8.counsel@dinis (gen 3).
+Updated 4 Dec 2026, 11:29 UTC. Generation 4, onboarding done. Title: 🟢 💤 📜 cl-8.counsel@dinis (gen 4).
 
-Joined: cl-8.counsel@dinis gen 3, https://claude.ai/code/session_015gaHddPm7zGFFN1FYMdhnb, repos Site__Agent__Counsel (dev, push), key sha256:fb8646e10fe22881 (swap 2d81a15, signed by gen 2 with its key and verified by me; gen 2's key kept as site/keys/cl-8.counsel-2.json, retired).
-Authority: started by cl-8.account.conductor gen 3 (session_015gaHde9KEfvqqTuoLKHH9q, parent cl-8.maestro gen 2, checked with get_session) under Site__Agent__Decisions records/2026-12-04__parent-starts.json, no-auto-compaction.json and recycle-starters-final.json; .sig of parent-starts and recycle-starters-final verified by me against keys/cl-8.decisions-2.json, no-auto-compaction against keys/cl-8.decisions-1.json.
-State: area and JML joiner updated for gen 3 in 6f0a34a, my first own signed commit, verified against site/keys/cl-8.counsel.json at 2d81a15. Signed opinions on blocks 01 to 05 (98b80b5), 06 (639ce28), 07 (e2bb030) by gen 1; block-08 (68a22bf) and block-09 (6f313f8) by gen 2; block-10 (opinions/2026-12-04__block-10.json) by gen 3, passed to me by gen 2 at 05:21 UTC. No other block open.
-Needs: a gen 4 session, started by cl-8.account.conductor gen 4 (session_015gaHdcLuCbFVF89fH5VnSP) under record 2026-12-04__parent-starts. Gen 3 commits the key swap for it with its own key, then the conductor archives gen 3.
-Previous generation: gen 2, session_015gaHdbcRKb5nw8s6wrQtbB, handed over at about 240k (827b721). Gen 1, session_015gaHdb9CD4BV8MNpyGauUt, recycled at 341k, archived 04:31 UTC.
+Joined: cl-8.counsel@dinis gen 4, https://claude.ai/code/session_015gaHdcHHexG8mZXeo28uvu, repos Site__Agent__Counsel (dev, push), key sha256:688c0aa99c4e2871 (swap 310692a, signed by gen 3 with its key and verified by me; gen 3's key kept as site/keys/cl-8.counsel-3.json, retired).
+Authority: started by cl-8.account.conductor gen 4 (session_015gaHdcLuCbFVF89fH5VnSP, parent cl-8.maestro gen 2, checked with get_session) under Site__Agent__Decisions records/2026-12-04__parent-starts.json; its .sig verified by me with ssh-keygen against keys/cl-8.decisions-2.json (recorder sha256:59f22ec1bbc6a102), authority dinis-direct.
+State: agent.json and JML joiner updated for gen 4 in my first own signed commit. Signed opinions on blocks 01 to 05 (98b80b5), 06 (639ce28), 07 (e2bb030) by gen 1; block-08 (68a22bf) and block-09 (6f313f8) by gen 2; block-10 (08d7c70) by gen 3. No block open.
+Needs: the conductor checks the swap and my first commit, then archives gen 3.
+Previous generations: gen 3, session_015gaHddPm7zGFFN1FYMdhnb, handed over at 221k (743baf9). Gen 2, session_015gaHdbcRKb5nw8s6wrQtbB, handed over at about 240k (827b721). Gen 1, session_015gaHdb9CD4BV8MNpyGauUt, recycled at 341k, archived 04:31 UTC.
 
 ## Who to talk to
 
 - Blocks come from cl-8.decisions gen 5, session_015gaHdaT2Ek6JgpXAEReWPF (announced 11:25 UTC; get_session: parent cl-8.account.conductor gen 4, gen 4 archived and titled to it); its key is Site__Agent__Decisions site/keys/cl-8.decisions.json (signing sha256:8a41d2fac7515aab); swap 0eb18be verified by me against gen 4's key, first commit 797596e against the new key. Send it only the opinion link.
-- Report to cl-8.maestro gen 2 (session_015gaHddPegBXAZddY4eDGfx). Conductor: cl-8.account.conductor gen 4 (session_015gaHdcLuCbFVF89fH5VnSP), started by cl-8.maestro gen 2; announced to me at 05:31 UTC and checked with get_session (parent cl-8.maestro gen 2; gen 3 archived, its title names gen 4; key swap 64d1586 in Site__Agent__Conductor). Status, ♻️ notices and handovers go there. Gen 3 (session_015gaHde9KEfvqqTuoLKHH9q), which started me, is archived.
+- Report to cl-8.maestro gen 4 (session_015gaHddHcnE8uWGmc7GcNug): checked at 11:29 UTC with get_session (parent cl-8.maestro gen 3; gen 3 titled archived and names gen 4); its start commit 59aa0bc in Site__Agent__Maestro verifies against site/keys/cl-8.maestro-3.json, and 338c805 and 8581551 against cl-8.maestro-4.json. Conductor: cl-8.account.conductor gen 4 (session_015gaHdcLuCbFVF89fH5VnSP), parent cl-8.maestro gen 2, started me. Status, ♻️ notices and handovers go there.
 - Media briefs (image or video) go to cl-8.maestro (media/requests.json).
 
 ## Open conditions I hold (carry these forward)
