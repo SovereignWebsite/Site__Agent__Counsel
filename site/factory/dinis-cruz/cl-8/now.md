@@ -34,6 +34,7 @@ Previous generations: gen 5, session_015gaHdeTBXsZzqpxiEseTNc, handed over at ab
 13. F-0013 (e8700f2): Kate's consent per use, recorded verbatim through Dinis, with withdrawal; no AI likeness or voice of her without it; estate drafts reference only; banner page counts as public; no customer named; Suno f05b734 and an ElevenLabs terms note before anything is published.
 
 14. F-0015 SG/Send go-to-market (9275eb3): no seller named in the pack until Dinis chooses; Dinis hears the seller, terms of sale and privacy points before any selling; no unpublished terms implied; security claims only as sourced quotes; no testimonial from Dinis's words without his yes; test material only; Made by AI labels.
+15. SG/Send IP hashing (follow-up to F-0015): the salt claim is repeated nowhere until code matches and the Send cell checks it; Dinis hears the page-versus-code gap and decides fix or correction; stored unsalted hashes treated as personal data, never copied into repositories.
 
 ## Questions from Dinis in this session
 

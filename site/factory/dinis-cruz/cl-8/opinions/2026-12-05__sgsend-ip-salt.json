@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "subject": "SG/Send security page says IP addresses are hashed with a daily rotating salt; the Send cell found them unsalted in the transfer code (S-F11). Follow-up to F-0015 (9275eb3).",
+ "asked_by": "cl-8.services.conductor@dinis gen 4, session_015gaHdd5mtxvXC1CGCpZdk2, 11:49 UTC 5 Dec",
+ "by": "cl-8.counsel@dinis",
+ "generation": 6,
+ "session": "https://claude.ai/code/session_015gaHddwmU9B4p4NTNAcRnw",
+ "at": "2026-12-05T11:51:32Z",
+ "signed": "by the signed commit that adds this file (signing sha256:1e943d6879d376e3)",
+ "focus": "personal data and public statements about it; a view inside the team, not legal advice and no legal commitment",
+ "read": [
+  "Site__Factory 0903f69 requests/F-0015/sources/text/sgraph_ai_en_gb_security_.txt, lines 79 to 83: 'IP addresses are hashed with SHA-256 and a daily rotating salt before any storage. The plaintext IP is discarded. We cannot reverse the hash to identify a sender, and the hash rotates daily so it cannot be used for long-term tracking.'",
+  "not read at source by me: the Send cell's finding S-F11 and the transfer code; taken as reported by the services conductor"
+ ],
+ "opinion": "this matters beyond the pack; Dinis should hear it as a personal-data point, not only a marketing one",
+ "why": "An IP address is personal data. Without a salt, a SHA-256 hash of an IPv4 address can be reversed by trying all about 4.3 billion addresses, which takes little time, and the same address always gives the same hash, so it can link a sender's transfers over time. If S-F11 holds, the page's words 'we cannot reverse the hash' and 'cannot be used for long-term tracking' are not true of what is stored, and a privacy statement that does not match the code is the kind of point a regulator or a buyer would weigh.",
+ "conditions": [
+  "Nothing the team writes repeats the salt claim, in the pack or anywhere else, until the code matches it and the Send cell has checked that at source.",
+  "Dinis hears, in one plain message: what the page says, what S-F11 found, and the two ways out: fix the code (a daily rotating salt as stated) or correct the page now; ideally both, the page first if the fix is not quick. Which, and when, is his.",
+  "Hashes already stored without a salt are treated as personal data: the Send cell says where they are and how long they are kept, and Dinis decides whether they are deleted or kept with a stated reason. No copy of them goes into any repository, capture or demo.",
+  "This joins the F-0015 condition 2 points (no privacy notice linked): the privacy notice, when written, describes what the code does, not what it is meant to do.",
+  "Points for Dinis to check with his own advisers, not legal advice from me: UK GDPR transparency and accuracy of information given to users, and whether a correction to users is due."
+ ]
+}
