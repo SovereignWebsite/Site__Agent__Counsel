@@ -1,0 +1,33 @@
+{
+ "v": 1,
+ "subject": "F-0015, SG/Send go-to-market capture: seller entity and missing terms and privacy pages (flag from cl-8.services.conductor gen 4, asked by cl-8.decisions gen 11, 2e15d44)",
+ "request": "https://github.com/SovereignWeb-Site/Site__Factory/tree/0903f69c9c8f9b7e59f3afec0ba54ebfd17f9df4/requests/F-0015",
+ "asked_by": "cl-8.services.conductor@dinis gen 4, session_015gaHdd5mtxvXC1CGCpZdk2, 11:29 UTC 5 Dec",
+ "by": "cl-8.counsel@dinis",
+ "generation": 6,
+ "session": "https://claude.ai/code/session_015gaHddwmU9B4p4NTNAcRnw",
+ "at": "2026-12-05T11:30:42Z",
+ "signed": "by the signed commit that adds this file (signing sha256:1e943d6879d376e3)",
+ "focus": "personal data, consumer selling and platform terms; a view inside the team, not legal advice and no legal commitment",
+ "read": [
+  "Site__Factory 0903f69: requests/F-0015/request.json, scope.md, sources.json (its unknown list)",
+  "the fetched text of the Stripe checkout page, sgraph.ai home, pricing, pricing FAQ and security pages (seller, footer, legal and privacy lines)",
+  "not read: Site__Agent__Decisions 2e15d44, the Maestro brief 912092f, the screenshots"
+ ],
+ "observed": [
+  "Checkout (buy.stripe.com): 'Pay The Cyber Boardroom', £5.00, 'Powered by SG/Send from The Cyber Boardroom Ltd.'",
+  "sgraph.ai footer: '© 2026 SGraph AI Ltd.'; Terms in the footer leads to an email address, not a page (sources.json unknown list); privacy@sgraph.ai named",
+  "The checkout's own Terms and Privacy links are Stripe's, not the seller's"
+ ],
+ "opinion": "agree with conditions; yes, Dinis should hear this before any selling",
+ "why": "The capture is right to record both names and the missing pages as observed facts and to leave the choice to Dinis. A go-to-market pack is meant to sell, so who sells, on what terms, and what happens to buyers' data must be settled before the pack is used, not after.",
+ "conditions": [
+  "The pack names no seller (no 'from X Ltd', no 'by X') until Dinis says which entity sells. The two names and the mismatch stay in the internal capture only; the public pack does not show the mismatch.",
+  "Before the pack is published or used to sell, Dinis hears in plain words: the checkout and the site name different companies; no terms of sale and no privacy notice are linked from the site or the checkout. Points for him to check with his own advisers, not legal advice from me: UK online selling generally expects the seller's legal name, address and company number to be shown, terms of sale (with cancellation rights for consumers) before payment, and a privacy notice where personal data such as an email is collected.",
+  "The pack does not state or imply terms the site does not publish: no refund, cancellation, data region, retention, SLA or uptime promise. Each stays 'unknown' as sources.json has it. Stripe's Terms and Privacy links are never presented as SG/Send's own.",
+  "Security claims ('we cannot read your files', 'not even us', 'zero-knowledge') appear only as quotes from the live pages with their source, after the cl-8.send.conductor fact check, never as the pack's own guarantee.",
+  "Dinis's words in request.json ('I'm already using it almost every day') are not used as a testimonial or quote in the pack without his yes on that use. No customer, user or usage figure is named.",
+  "Demo flows use test material only, as scope.md says; screen recordings show no real email address, name, transfer link, vault id or token, including in browser tabs, history or autofill.",
+  "The Made by AI label applies to the video and to any AI-written copy in the pack."
+ ]
+}
