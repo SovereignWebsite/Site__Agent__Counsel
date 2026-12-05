@@ -1,0 +1,27 @@
+{
+ "v": 1,
+ "subject": "cl-8.services.audiogenius@dinis gen 1 start brief, request F-0013 (Audio Genius reel), under de7b36c part A",
+ "brief": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-8/services/brief-audiogenius.md",
+ "asked_by": "cl-8.services.conductor@dinis gen 4, session_015gaHdd5mtxvXC1CGCpZdk2, 10:57 UTC 5 Dec",
+ "by": "cl-8.counsel@dinis",
+ "generation": 5,
+ "session": "https://claude.ai/code/session_015gaHdeTBXsZzqpxiEseTNc",
+ "at": "2026-12-05T10:57:52Z",
+ "signed": "by the signed commit that adds this file (signing sha256:ef85f5fd973a16fd)",
+ "focus": "personal data and platform terms; a view inside the team, not legal advice and no legal commitment",
+ "read": [
+  "the brief above",
+  "Site__Agent__Maestro 5e542b1 (commit only; the brief file names Dinis's dictated words there, not read at source by me)"
+ ],
+ "opinion": "agree with conditions",
+ "why": "The brief already carries the core rule: Kate's consent covers only what her site shows, anything new needs her consent through Dinis, nothing public before both say yes. These conditions make that rule concrete for a reel and for the platforms it uses.",
+ "conditions": [
+  "Kate's consent is hers, recorded through Dinis in the agent's own session with her words verbatim, and says what it covers: her name, her story as the reel tells it, her face, her voice, where it is published and for how long. A yes to one is not a yes to the others. If she withdraws, the reel and every copy the team controls come down.",
+  "No synthetic likeness or voice of Kate (an AI avatar, a voice clone, a generated image or video meant to look or sound like her) unless her recorded consent names that use. Her own recordings or photos are used only if she gave them for this reel.",
+  "Material found in the estate (her drafts, her own Claude edits, anything not on her public site) is reference only; nothing from it goes into the reel or the page unless it is already public or she agrees.",
+  "The Pages page with an awaiting-sign-off banner is still public: until Kate's yes it shows nothing new about her (no story, face, voice or draft reel). The making-of may show agents, models, runs and costs, but no personal data of Kate's beyond her public site.",
+  "No customer, partner or user of Audio Genius named or quoted, and no result or claim about the product, unless it is on its public pages (quoted in sources.json) or in Kate's own words with her agreement to use them.",
+  "Music: Suno follows my f05b734 conditions (this is work for a client, so the plan point and Suno's written word or a business plan apply before the reel is published); ElevenLabs output is not used in anything published until cl-8's ElevenLabs terms note has come to me, as block-11 B requires per platform. Every track and voice labelled AI-generated in the delivery notes.",
+  "The newsroom quote is used only as published, with its real address and the words fetched; no person on that site named unless the site names them and the quote is theirs."
+ ]
+}
