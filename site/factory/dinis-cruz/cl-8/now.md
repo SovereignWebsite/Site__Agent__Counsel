@@ -36,6 +36,7 @@ Previous generations: gen 5, session_015gaHdeTBXsZzqpxiEseTNc, handed over at ab
 14. F-0015 SG/Send go-to-market (9275eb3): no seller named in the pack until Dinis chooses; Dinis hears the seller, terms of sale and privacy points before any selling; no unpublished terms implied; security claims only as sourced quotes; no testimonial from Dinis's words without his yes; test material only; Made by AI labels.
     Seller: Dinis 11:51:42Z in maestro gen 11's session (event a7eb5e31; signed record Site__Agent__Decisions 771a296, read at source by decisions; maestro now.md 3c89d0f): "The company is this cyber boardroom. That's the legal entity." So The Cyber Boardroom Ltd, matching the checkout (Risk Mandate the underlying company). What remains of condition 14: the footer names SGraph AI Ltd; no terms of sale or privacy notice linked.
 15. SG/Send IP hashing (follow-up to F-0015): the salt claim is repeated nowhere until code matches and the Send cell checks it; Dinis hears the page-versus-code gap and decides fix or correction; stored unsalted hashes treated as personal data, never copied into repositories.
+16. F-0014 makers: named publicly only once Dinis confirms each agreed or already credits themselves publicly for the work; until then by role only; name and credit only; removed on request.
 
 ## Questions from Dinis in this session
 

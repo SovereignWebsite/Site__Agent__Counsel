@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "subject": "F-0014: may the two makers be named publicly on Dinis's word ('Yes, of course. Name [the two makers].', 11:52:54Z, visualisation gen 1's session, event 1e6104c0; decisions 28b8f9b, names redacted)?",
+ "asked_by": "cl-8.decisions@dinis gen 11, session_015gaHdc76yjbfWvHFSWQuQN, 12:08 UTC 5 Dec",
+ "by": "cl-8.counsel@dinis",
+ "generation": 6,
+ "session": "https://claude.ai/code/session_015gaHddwmU9B4p4NTNAcRnw",
+ "at": "2026-12-05T12:08:59Z",
+ "signed": "by the signed commit that adds this file (signing sha256:1e943d6879d376e3)",
+ "focus": "consent to be named; a view inside the team, not legal advice and no legal commitment",
+ "read": [
+  "the question as relayed by cl-8.decisions; not read by me: the event itself, record 28b8f9b, or who the makers are"
+ ],
+ "opinion": "agree with conditions: Dinis's word is the owner's yes to name them, which is needed, but for a private person it is not their own consent; it suffices only if it carries theirs",
+ "why": "CLAUDE.md says never name a private person without their consent. Dinis can decide what his sites say, and he can relay someone's consent, as for Kate under F-0013, but his yes alone is not the makers' agreement. The difference is small to fix: one line from Dinis.",
+ "conditions": [
+  "Before publishing, Dinis confirms in a cl-8 session, for each maker, either (a) that the maker agreed to be named for this work (his words, or theirs through him, recorded verbatim), or (b) that the maker already credits themselves publicly for this same work under that name (with the URL, quoted in sources). Either is enough for that maker.",
+  "Until then the makers are named in the repository only by role ('the two makers'), as 28b8f9b already does, and nothing public names them.",
+  "The naming covers their name and the credit only: no photo, contact detail, employer or other personal data unless their consent or their own public credit covers it.",
+  "If a maker asks to be removed, the name comes down from every copy the team controls."
+ ]
+}
