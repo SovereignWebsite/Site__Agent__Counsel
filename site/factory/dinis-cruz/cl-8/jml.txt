@@ -1,6 +1,6 @@
-**JML joiner: cl-8.counsel@dinis** (gen 5)
+**JML joiner: cl-8.counsel@dinis** (gen 6)
 
-cl-8, 2026-12-04T21:42Z; predecessor gen 4, session_015gaHdcHHexG8mZXeo28uvu (checks carried from gen 4)
+cl-8, 2026-12-05T11:24Z; predecessor gen 5, session_015gaHdeTBXsZzqpxiEseTNc (checks carried from gen 5)
 
 14 of 19 done, 2 partial, 0 missing, 3 n/a.
 
