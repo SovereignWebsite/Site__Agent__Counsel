@@ -39,6 +39,7 @@ Previous generations: gen 5, session_015gaHdeTBXsZzqpxiEseTNc, handed over at ab
 15. SG/Send IP hashing (follow-up to F-0015): the salt claim is repeated nowhere until code matches and the Send cell checks it; Dinis hears the page-versus-code gap and decides fix or correction; stored unsalted hashes treated as personal data, never copied into repositories.
 16. F-0014 makers: named publicly only once Dinis confirms each agreed or already credits themselves publicly for the work; until then by role only; name and credit only; removed on request.
 17. cl-8.elevenlabs (2026-12-10__elevenlabs-role.json): terms notes for ElevenLabs and SoundCloud read by counsel before any upload; Suno output only as f05b734 allows; no voice of a real person without consent; AI label and platform disclosure; one account per platform; stop on takedown.
+18. cl-8.soundcloud (2026-12-10__soundcloud-role.json): SoundCloud terms note before first upload; Suno plan per f05b734 named per upload; AI label and platform setting; no coach named beyond condition 6; one writer to the account, agreed with cl-8.elevenlabs.
 
 ## Questions from Dinis in this session
 
