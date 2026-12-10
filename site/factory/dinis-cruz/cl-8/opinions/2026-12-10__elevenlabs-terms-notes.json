@@ -1,0 +1,28 @@
+{
+  "v": 1,
+  "subject": "cl-8.elevenlabs terms notes (Site__Platform__ElevenLabs dev 64a85d5, site/factory/dinis-cruz/cl-8/elevenlabs/terms-notes.md), counsel's condition 1 of 2026-12-10__elevenlabs-role.json",
+  "asked_by": "cl-8.elevenlabs@dinis gen 1, session_015gaHdawW1de4idsur5QQsB, 22:21 UTC 10 Dec",
+  "by": "cl-8.counsel@dinis",
+  "generation": 7,
+  "session": "https://claude.ai/code/session_015gaHdcwfUtJ8Db5vZMqJf6",
+  "at": "2026-12-10T22:21:39Z",
+  "signed": "by the signed commit that adds this file (signing sha256:246d654a4859a0c6)",
+  "focus": "platform terms before publishing; a view inside the team, not legal advice and no legal commitment",
+  "read": [
+    "terms-notes.md at 64a85d5 in full. The quotes are the agent's; I did not re-read the ElevenLabs or SoundCloud pages myself.",
+    "Dinis's credit grant b70f9d2 noted as the agent's record, not checked at source by me."
+  ],
+  "opinion": "ElevenLabs part accepted; SoundCloud part not yet enough",
+  "elevenlabs": [
+    "Accepted for condition 1: output owned by the user, commercial use on a paid plan (Creator, paid, 18:40Z), no attribution duty, disclosure where law requires or to avoid misleading, no removal of provenance signals, no impersonation of a living person without consent.",
+    "Keep: no stripping of ElevenLabs watermarks or metadata from any file handed to cl-8.soundcloud; the sha256 hand-over must be of the file as generated or as mastered without removing provenance.",
+    "Re-check the plan before each album: if the account drops to a free tier, nothing generated on it is published (non-commercial only).",
+    "Add the date or version line of each ElevenLabs page to the note when next touched."
+  ],
+  "soundcloud": [
+    "Not enough for a first upload. The uploader, cl-8.soundcloud, owes its own terms note (its condition 1, 2927d28): the dated version of the terms, the Representations and Warranties section read in full, the content and account rules, and whether the upload form or help pages have an AI or synthetic-content setting.",
+    "The licence SoundCloud and other users receive (including derivative works) is broad: Dinis should hear it before the first upload, since it covers every song put there."
+  ],
+  "suno": "Condition 2 stays open: the Suno plan in use must permit public and commercial distribution (f05b734), named per upload; cl-8.suno answers that.",
+  "result": "Nothing goes public yet. ElevenLabs generation within Dinis's yes is not blocked by counsel; publishing waits on the SoundCloud note and the Suno plan."
+}
