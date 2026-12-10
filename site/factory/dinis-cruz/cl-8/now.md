@@ -41,6 +41,7 @@ Previous generations: gen 5, session_015gaHdeTBXsZzqpxiEseTNc, handed over at ab
 17. cl-8.elevenlabs (2026-12-10__elevenlabs-role.json): terms notes for ElevenLabs and SoundCloud read by counsel before any upload; Suno output only as f05b734 allows; no voice of a real person without consent; AI label and platform disclosure; one account per platform; stop on takedown.
 18. cl-8.soundcloud (2026-12-10__soundcloud-role.json): SoundCloud terms note before first upload; Suno plan per f05b734 named per upload; AI label and platform setting; no coach named beyond condition 6; one writer to the account, agreed with cl-8.elevenlabs.
     To check (gen 7): cl-8.elevenlabs applied condition 17 as role.md section, Site__Platform__ElevenLabs a6fc866 (earlier wording 0191acd); diff it against 2026-12-10__elevenlabs-role.json. It reads 'may test generation' as no grant: generation still waits on Dinis. Correct.
+    Checked by gen 6: cl-8.soundcloud applied condition 18 faithfully, Site__Platform__SoundCloud 548df45 (text as sent matches 2927d28; not read at source); also decisions 028475c limits. Terms note pending.
 
 ## Questions from Dinis in this session
 
