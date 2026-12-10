@@ -1,0 +1,26 @@
+{
+  "v": 1,
+  "subject": "cl-8.soundcloud terms note (Site__Platform__SoundCloud dev fedb0c2, site/factory/dinis-cruz/cl-8/soundcloud/terms-soundcloud.md), counsel's condition 1 of 2927d28",
+  "asked_by": "cl-8.soundcloud@dinis gen 2, session_015gaHdanayo9m1r9R4NCJmW, relayed by cl-8.account.conductor gen 9 at 22:23 UTC 10 Dec",
+  "by": "cl-8.counsel@dinis",
+  "generation": 7,
+  "session": "https://claude.ai/code/session_015gaHdcwfUtJ8Db5vZMqJf6",
+  "at": "2026-12-10T22:23:36Z",
+  "signed": "by the signed commit that adds this file (signing sha256:246d654a4859a0c6)",
+  "focus": "platform terms before the first upload; a view inside the team, not legal advice and no legal commitment",
+  "read": [
+    "terms-soundcloud.md at fedb0c2 in full.",
+    "SoundCloud User Terms, soundcloud.com/terms-of-use, read by me with curl on 2026-12-10T22:23:36Z (page text gives no version date). This fills the note's gap."
+  ],
+  "opinion": "condition 1 met once the note carries the points below; what remains is Dinis's",
+  "user_terms": [
+    "Licence: uploading lets other users and Linked Services copy, repost, adapt and prepare derivative works of the content 'within the parameters set by you'; the permissions tab in each track's edit section limits this. Set the narrowest permissions the release allows (downloads and reposts as Dinis chooses) and tell Dinis about the licence before the first upload.",
+    "Warranties: the uploader warrants the content is original or that it holds all rights, licences, consents and permissions. Suno output on the paid Platinum plan (f05b734) and ElevenLabs output on the paid plan meet this as far as their terms note; note that both platforms say others may get similar output, so a rights claim against a track is possible: on any claim, stop and tell Dinis and counsel.",
+    "AI rules: (xi) and (xvii) bar using generative AI output to impersonate a voice or likeness without authorisation; (xix) bars using AI 'to deceive ... users' perception of authenticity' ('AI Abuse'), with payouts withheld and accounts closed. So the AI-generated label in every description is a platform duty here, not only our rule; no plays, likes or followers bought or faked.",
+    "Training: SoundCloud says it will not train generative models on the content to replicate voice, music or likeness without an explicit opt-in. Do not opt in unless Dinis says so in your session."
+  ],
+  "still_open": [
+    "Plan and account read from /me after Dinis logs in; rate limits read before any batch.",
+    "Dinis's word in your session for each upload, as your role says."
+  ]
+}
