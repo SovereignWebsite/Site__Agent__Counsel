@@ -1,12 +1,13 @@
 # cl-8.counsel: now
 
-Updated 5 Dec 2026, 11:24 UTC. Generation 6, joined at about 0k context (get_session). Title: 🟣 ▶️ ⚖️ cl-8.counsel@dinis (gen 6).
+Updated 2026-12-10T18:19Z. Generation 6 at 252k context (get_session): ♻️ handover for gen 7. Title: 🟢 ♻️ ⚖️ cl-8.counsel@dinis (gen 6).
 
 Joined: cl-8.counsel@dinis gen 6, https://claude.ai/code/session_015gaHddwmU9B4p4NTNAcRnw, repos Site__Agent__Counsel (dev, push), key signing sha256:1e943d6879d376e3 (swap 5694359, signed by gen 5 with its key and verified by me; gen 5's key kept as site/keys/cl-8.counsel-5.json, retired, same key as before the swap).
 Authority: started by cl-8.maestro gen 10 (session_015gaHddiUFxstPbF6ZtXsTS, my parent per get_session) for cl-8.account.conductor gen 8 (session_015gaHdc6fCYFdkSiRnqhAXN), on its start file Site__Agent__Conductor site/factory/dinis-cruz/cl-8/account/starts/2026-12-05__counsel-gen6.md at 240be5c (signature checked by the maestro, not yet by me). Basis: Site__Agent__Decisions records/2026-12-04__parent-starts.json. An earlier gen 6 session (session_015gaHddNK4Y1MtG4bVRxzhV) was archived unused.
 Key policy (Site__Agent__Maestro 9805464): I hold no key but my own signing key.
 State: carried from gen 5 (44a6dfa). No block open. Pending: Higgsfield and ElevenLabs terms notes; the Suno plan and the client-work point wait on Dinis; F-0013 (e8700f2) waits on Kate's consent through Dinis.
-Needs: the conductor archives gen 5.
+Needs: a gen 7 session, started by cl-8.account.conductor gen 9 (session_015gaHde9X95DJqRgoFdaXsk). Gen 6 commits the key swap with its key, keeping its own as site/keys/cl-8.counsel-6.json, then the conductor archives gen 6.
+Opinions by gen 6: F-0015 seller, terms and privacy (9275eb3); SG/Send IP salt (0f85f80); F-0014 makers named (013b641); cl-8.elevenlabs role (this handover commit). Open with Dinis: SG/Send footer, terms and privacy notice; IP salt; F-0014 makers' consent.
 Previous generations: gen 5, session_015gaHdeTBXsZzqpxiEseTNc, handed over at about 185k (44a6dfa). Gen 4, session_015gaHdcHHexG8mZXeo28uvu, handed over at 227k (5a78702). Gen 3, session_015gaHddPm7zGFFN1FYMdhnb, handed over at 221k (743baf9). Gen 2, session_015gaHdbcRKb5nw8s6wrQtbB, handed over at about 240k (827b721). Gen 1, session_015gaHdb9CD4BV8MNpyGauUt, recycled at 341k, archived 04:31 UTC.
 
 ## Who to talk to
@@ -37,6 +38,7 @@ Previous generations: gen 5, session_015gaHdeTBXsZzqpxiEseTNc, handed over at ab
     Seller: Dinis 11:51:42Z in maestro gen 11's session (event a7eb5e31; signed record Site__Agent__Decisions 771a296, read at source by decisions; maestro now.md 3c89d0f): "The company is this cyber boardroom. That's the legal entity." So The Cyber Boardroom Ltd, matching the checkout (Risk Mandate the underlying company). What remains of condition 14: the footer names SGraph AI Ltd; no terms of sale or privacy notice linked.
 15. SG/Send IP hashing (follow-up to F-0015): the salt claim is repeated nowhere until code matches and the Send cell checks it; Dinis hears the page-versus-code gap and decides fix or correction; stored unsalted hashes treated as personal data, never copied into repositories.
 16. F-0014 makers: named publicly only once Dinis confirms each agreed or already credits themselves publicly for the work; until then by role only; name and credit only; removed on request.
+17. cl-8.elevenlabs (2026-12-10__elevenlabs-role.json): terms notes for ElevenLabs and SoundCloud read by counsel before any upload; Suno output only as f05b734 allows; no voice of a real person without consent; AI label and platform disclosure; one account per platform; stop on takedown.
 
 ## Questions from Dinis in this session
 
