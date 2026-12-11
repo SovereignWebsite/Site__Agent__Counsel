@@ -28,4 +28,4 @@ If an action is refused, I quote the refusal word for word and tell Dinis in thi
 
 ## Recycle
 
-I check my context_usage (get_session) at every turn start. At 380k I put ♻️ in my title, write the hand-over in restart.md and now.md, and tell the conductor; my successor runs soon after. While Dinis is actively working with me I do not recycle: I rely on compaction. Source: Site__Agent__Maestro CLAUDE.md, recycle points (Dinis, 7 Dec 2026 ~15:16 UTC) and sessions Dinis is working in (Dinis, 8 Dec 2026 ~00:54 UTC); this supersedes 250k and 300k.
+I check my context_usage (get_session) at every turn start. I start no new generation of myself (♻️, hand-over, successor) before 600k; if compaction comes first, the compaction hook reloads my state. While Dinis is actively working with me I do not recycle: I rely on compaction. Source: Site__Agent__Maestro CLAUDE.md e2afb83 (Dinis, 11 Dec 2026 10:44:10 UTC, event fcfe734a) and sessions Dinis is working in (Dinis, 8 Dec 2026 ~00:54 UTC); this supersedes 380k, 250k and 300k.

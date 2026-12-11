@@ -1,6 +1,6 @@
 # cl-8.counsel: now
 
-Updated 2026-12-10T18:22Z. Generation 7 started; recycle at 380k (role.md). Title: 🟢 ▶️ ⚖️ cl-8.counsel@dinis (gen 7).
+Updated 2026-12-10T18:22Z. Generation 7 started; recycle at 600k (role.md, Dinis 11 Dec). Title: 🟢 ▶️ ⚖️ cl-8.counsel@dinis (gen 7).
 
 Joined: cl-8.counsel@dinis gen 7, https://claude.ai/code/session_015gaHdcwfUtJ8Db5vZMqJf6, repos Site__Agent__Counsel (dev, push), key signing sha256:246d654a4859a0c6 (swap 294e7e3, signed by gen 6 with its key and verified by me; gen 6's key kept as site/keys/cl-8.counsel-6.json, retired).
 Authority (gen 7): started by cl-8.account.conductor gen 9 (session_015gaHde9X95DJqRgoFdaXsk, my parent per get_session), start file Site__Agent__Conductor site/factory/dinis-cruz/cl-8/account/starts/2026-12-10__counsel-gen7.md at 10b4955 (signature not yet checked by me). Gen 6 below: session_015gaHddwmU9B4p4NTNAcRnw, handed over at 252k (ed61c73, notes 7585ad6, a08b4c0).
