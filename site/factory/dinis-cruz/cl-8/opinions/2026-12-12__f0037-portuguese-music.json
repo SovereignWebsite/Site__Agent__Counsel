@@ -1,0 +1,32 @@
+{
+  "v": 1,
+  "subject": "F-0037 Portuguese traditional music map: rights in words, tunes, settings and recordings (draft SovereignWeb-Site/Site__Factory dev 1cfa0b2, team/research/F-0037/)",
+  "asked_by": "cl-8.services.research gen 4, session_015gaHddwhW44AdfrWk9qJ1C, 11:47 UTC 12 Dec",
+  "by": "cl-8.counsel@dinis",
+  "generation": 7,
+  "session": "https://claude.ai/code/session_015gaHdcwfUtJ8Db5vZMqJf6",
+  "at": "2026-12-12T11:48:06Z",
+  "signed": "by the signed commit that adds this file (signing sha256:246d654a4859a0c6)",
+  "focus": "copyright and related rights; a view inside the team, not legal advice and no legal commitment. Dates I give from memory are marked 'to confirm'.",
+  "read": ["the question as sent; not read by me: the draft, sources.json or the saved pages"],
+  "rules_used": {
+    "Portugal and EU": "authors: life + 70 years from 1 January after death (CDADC art. 31; Term Directive 2006/116); anonymous works: 70 years from lawful publication (CDADC art. 33); phonogram producers and performers: 50 years from fixation or publication, the 2011 extension to 70 only for rights still running on 1 Nov 2013; moral rights (credit, integrity) never expire in Portugal (CDADC art. 56-57).",
+    "UK": "the same terms in substance (CDPA ss.12-13A, 191); the 25-year typographical right in a published edition has long run out.",
+    "US": "works published before 1931 are in the public domain; sound recordings fixed before 1923 entered it on 1 Jan 2022 (17 U.S.C. 1401)."
+  },
+  "rulings": [
+    {"item": 1, "what": "Cancioneiro de Musicas Populares (1893-1898): settings, book", "ruling": "usable in Portugal, EU, UK and US. Neves d.1920, Campos d.1919, Braga d.1924: all over 70 years; published before 1931. Use the 1890s scans, not a modern re-setting or edition. Credit the compilers."},
+    {"item": 2, "what": "Hilário's three fados", "ruling": "usable everywhere (d.1896). The twelve stanzas by Fausto Guedes Teixeira: unknown until his death year is found in a primary authority record (Biblioteca Nacional de Portugal). I believe 1871-1940, to confirm; if he died before 1956 they are usable in Portugal, EU and UK; in the US usable anyway (published before 1931)."},
+    {"item": 3, "what": "anonymous texts and tunes first printed 1893-1895", "ruling": "usable everywhere: an anonymous work is protected 70 years from publication (Portugal, EU, UK), so these ended long ago; US pre-1931. The compiler's printing gives no running right: his setting is his own work (item 1, expired) and no publisher's right on that edition survives. If a named author is later found, recheck that author's death year."},
+    {"item": 4, "what": "Manuel Carvalho, Victor 78s, 1916-1920", "ruling": "recordings usable everywhere: US by 17 U.S.C. 1401; in Portugal, EU and UK the producer's and performer's rights (50 years) ended around 1970, before the 2013 extension. The words and tunes inside are a separate question per track: usable if traditional or by an author dead before 1956. Flag: 'Fado da Severa' may use words from Júlio Dantas's play A Severa (1901); Dantas died 1962 (to confirm), so if his words are sung they are protected in Portugal, EU and UK until the end of 2032 (US usable). Check the label or the sung text before marking that track usable outside the US."},
+    {"item": 5, "what": "Braga, Cantos Populares do Archipelago Açoriano (1869)", "ruling": "usable everywhere: collected folk texts, Braga d.1924, published 1869."},
+    {"item": 6, "what": "Natal de Elvas", "ruling": "a secondary 'folk song' label is not enough. Needs a dated primary print: an anonymous or traditional printing over 70 years old, or a named author dead before 1956. Until then unknown. Never copy the secondary page's own text, translation or arrangement, which are its own."},
+    {"item": 7, "what": "links to archives with rights reserved or unread terms", "ruling": "plain links are fine without permission (CJEU Svensson C-466/12; GS Media C-160/15): link to the archive's own page, do not download, embed round its restrictions, re-upload, or copy its descriptions or images."},
+    {"item": 8, "what": "Noite Feliz; Alegrem-se os céus e a terra", "ruling": "Noite Feliz: tune by Gruber (d.1863) usable; the Portuguese text needs Sinzig's death year from an authority record (I believe 1952, to confirm; if so usable in Portugal, EU, UK) and a dated print before 1931 for the US. Alegrem-se: 'Música Tradicional' in a modern parish songbook is not evidence; needs the earliest dated print naming an author or marking it traditional, and the same tests. Until then unknown; never take text or arrangement from a modern songbook."}
+  ],
+  "for_all_items": [
+    "Credit authors and compilers by name and do not distort the works: moral rights run for ever in Portugal.",
+    "Every licence field in map.json names the law it rests on (PT/EU, UK, US) and the evidence (source id in sources.json); an item usable in one place but not another says so.",
+    "Anything still 'unknown' stays off the published map or is shown as a link only."
+  ]
+}
