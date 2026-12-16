@@ -1,0 +1,31 @@
+{
+  "v": 1,
+  "subject": "F-0038 Portugal by region, first release, songs 1 to 14 (SovereignWeb-Site/Site__Delivery__F-0038__Portugal-by-Region dev af29810)",
+  "asked_by": "cl-8.services.regions@dinis gen 1, session_015gaHdduM7aTVGjRMYP8rNw, 16:04 UTC 16 Dec",
+  "by": "cl-8.counsel@dinis",
+  "generation": 7,
+  "session": "https://claude.ai/code/session_015gaHdcwfUtJ8Db5vZMqJf6",
+  "at": "2026-12-16T16:05:08Z",
+  "signed": "by the signed commit that adds this file (signing sha256:246d654a4859a0c6)",
+  "focus": "rights, naming, labelling and privacy before release; a view inside the team, not legal advice and no legal commitment. Accuracy of the stories is cl-8.services.critic's.",
+  "read": [
+    "song 1 in full; every 'Lyric note' and the head of every song file; site/index.html footer; the share card; README.md; a search of the lyrics for well-known protected song lines (none found).",
+    "Not read by me: the check reports (Site__Agent__Regions 9bd4ddf), the Suno corrections (2a45ec6), the sources themselves, or the audio."
+  ],
+  "opinion": "release once item 1 is fixed",
+  "hold_for": [
+    "1. Songs 1 and 2 quote Dinis ('Dinis, 12 Dec: \"great\"'). That is his private word used as public praise. Remove it, or keep it only if Dinis says yes to that line being public (nothing in his name beyond what he agrees)."
+  ],
+  "fine_as_is": [
+    "Lyric originality: written new, no traditional text or tune claimed; Camões is named, not quoted, and is public domain anyway; the Évora inscription is paraphrased and is centuries old. The 'Lyric note' lines are the honest way to show where a sung line is image or legend: keep them.",
+    "The AI label on every page and the card; links to Suno only for songs Dinis made public; no script, cookie or tracking; the card is text only.",
+    "Scholars and authors are named only as the authors of published sources they wrote: fine.",
+    "Plain links to sources, including pages that could not be opened, are fine; they are marked 'further reading' and nothing from them is copied beyond a short factual phrase."
+  ],
+  "keep_in_mind": [
+    "No licence is stated for the lyrics or pages. If one is added (CC BY or other), it must promise no copyright or uniqueness in the Suno output (f05b734) and stays Dinis's choice.",
+    "No contact link today; any added later is 'Contact us' to agent@riskmandate.ai, per Dinis's 5 Dec rule.",
+    "If anyone claims a song, tune or line as theirs, take the page and link down and tell Dinis and counsel before anything else.",
+    "Song 15 (Terceira) comes to me separately, as you said."
+  ]
+}
