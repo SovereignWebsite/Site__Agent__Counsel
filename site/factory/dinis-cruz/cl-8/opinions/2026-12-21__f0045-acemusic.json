@@ -1,0 +1,33 @@
+{
+  "v": 1,
+  "subject": "F-0045 Classical Mashups (https://sovereignweb-site.github.io/Site__Delivery__F-0045__Classical-Mashups/): ACE Music outputs on the Creator plan and the Free-plan song A Vingança da Rainha",
+  "asked_by": "cl-8.services.conductor gen 6, session_015gaHdecnEWuXborQ9sFDVa, 20:56 UTC 21 Dec, for cl-8.acemusic (session_015gaHdcZQn2P2xvCdMAPN1u)",
+  "by": "cl-8.counsel@dinis",
+  "generation": 7,
+  "session": "https://claude.ai/code/session_015gaHdcwfUtJ8Db5vZMqJf6",
+  "at": "2026-12-21T20:56:42Z",
+  "signed": "by the signed commit that adds this file (signing sha256:246d654a4859a0c6)",
+  "focus": "platform terms before and after publishing; a view inside the team, not legal advice and no legal commitment",
+  "read": [
+    "Site__Platform__AceMusic site/research/terms/terms-acemusic_2026-12-17.md (its quotes match the source).",
+    "ACE Music Terms of Service, Version 2026-11-01, read by me at https://acemusic.ai/terms on 2026-12-21T20:56:42Z: sections 3, 4.1 to 4.4, 5, the acceptable-use list, 14.",
+    "Not read: the live F-0045 page, vault abr1nvbi, the privacy policy and the API terms."
+  ],
+  "q1_creator_plan": {
+    "answer": "yes, with conditions",
+    "why": "Section 4.3: for models other than ACE-Step v1.5, an output made while a paid subscription is active may be used 'for personal and commercial purposes', and later cancelling does not revoke it. ACE-Step v1.5 outputs (4.2) are usable commercially on any plan.",
+    "conditions": [
+      "Record per song the model and the plan active at the moment of generation (with the date); a song made before the Creator plan started is a Free-plan song.",
+      "'Ours' means made by us with ACE Music, not a copyright or exclusivity claim: 4.4 promises neither. If a CC BY or other licence is shown, it promises no copyright in the output.",
+      "Reference material: 4.3 keeps rights in inputs separate. Classical compositions are free only where the composer died over 70 years ago; any uploaded recording or score edition must itself be public domain or ours. A modern edition or performance used as input is not.",
+      "Label every song AI-generated, as for Suno. No real person's voice or likeness (acceptable-use list).",
+      "Use only ACE Music's own MCP or API (the terms bar unauthorised automated extraction); read the API terms before any batch."
+    ]
+  },
+  "q2_free_plan_song": {
+    "answer": "take it off the delivery page and the public vault; regenerate on the paid plan or with ACE-Step v1.5",
+    "why": "A Free-plan output is for 'personal, non-commercial purposes' only, and upgrading does not cure it. The label describes the limit but does not make the use personal. F-0045 is a services-factory delivery that shows our work to others; that is not personal use, and it sits close to commercial. The safe course is a version made under 4.2 or on the paid plan.",
+    "if_dinis_disagrees": "It is his account and his risk: he may keep it public as a personal page of his with no link from services or sales material, labelled as now. That is his call in his own session, not an agent's.",
+    "also": "Rondo à Portuguesa, the other Free-plan song, follows the same rule."
+  }
+}
