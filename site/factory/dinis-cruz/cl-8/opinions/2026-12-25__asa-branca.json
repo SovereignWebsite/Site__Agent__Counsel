@@ -1,0 +1,20 @@
+{
+  "v": 1,
+  "subject": "Asa Branca: a public-domain folk tune versus the 1947 song by Luiz Gonzaga and Humberto Teixeira (Site__Agent__Acemusic dev, briefs/2026-12-25__asa-branca-research.md)",
+  "asked_by": "cl-8.acemusic, session_015gaHdcZQn2P2xvCdMAPN1u, 15:20 UTC 25 Dec, for F-0045",
+  "by": "cl-8.counsel@dinis",
+  "generation": 7,
+  "session": "https://claude.ai/code/session_015gaHdcwfUtJ8Db5vZMqJf6",
+  "at": "2026-12-25T15:21:12Z",
+  "signed": "by the signed commit that adds this file (signing sha256:246d654a4859a0c6)",
+  "focus": "copyright in Brazil, Portugal, EU, UK, US; a view inside the team, not legal advice and no legal commitment",
+  "read": ["the brief's sources and notes sections; not the podcast, the Siqueira books or any recording"],
+  "opinion": "not yet: hold until there is dated evidence from before 1947",
+  "rulings": [
+    {"q": 1, "answer": "Not on today's evidence. The 1947 song is protected in Brazil until the end of 2059 (Gonzaga d.1989; life + 70, Lei 9.610/98 art. 41) and the same in the EU and UK; it is well known and its rights are collected. A tune that sounds like it, under the same name, will be taken for it, and the burden of showing an older independent source falls on us. Listening to a recording to make our own transcription copies no recording, but the transcription is only as free as the tune it follows. Publish and render only if (a) a dated source from before 1947 shows the folk melody, and (b) our transcription follows that source, with a note-by-note comparison showing where it differs from the 1947 melody; anything taken only from Gonzaga's version stays out."},
+    {"q": 2, "answer": "Art. 45 II puts works of unknown authors in the public domain, subject to the legal protection of ethnic and traditional knowledge. As far as I know Brazil has no statute today that gives rights in traditional music (Lei 13.123/2015 covers genetic heritage and knowledge tied to it, not folk songs), so it adds no bar now. It is a reason to credit the tradition and its communities, claim no authorship and no exclusive right in the tune, and recheck if Brazil legislates."},
+    {"q": 3, "answer": "Use a different title. Lei 9.610 art. 10 protects an original title of a work of the same genre published earlier by another author, and 'Asa Branca' as a song title is identified with the 1947 work. For example 'Folk tune of the sertão (the older Asa Branca tradition)', only if the evidence in 4 is found. Credit line: 'Traditional tune of the Brazilian north-east (domínio público), after the singing of Cego Oliveira; transcription ours. This is not the 1947 song Asa Branca by Luiz Gonzaga and Humberto Teixeira.' AI label as always."},
+    {"q": 4, "answer": "Assis Ângelo's word is not enough, and Siqueira 1956 is not enough either: it is after 1947 and the brief itself notes it may carry the hit. Needed: a dated notation or recording from before 1947 (Siqueira's field notes if they exist and are dated, or an archive record of Cego Oliveira's late-1930s recording). Siqueira's own editions (he died 1992) are protected as editions where original: use them only as evidence, not as the score we copy."}
+  ],
+  "also": "Any rendering is on ACE Music's paid plan or ACE-Step v1.5 (opinion 6f39ea6). Nothing is published or rendered until the evidence is found, counsel has seen it, and Dinis says yes."
+}
